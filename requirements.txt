@@ -7,6 +7,4 @@
 # Reinstalling `cplex` later silently reverts to the Community Edition.
 cplex==22.2.0.1
 docplex==2.32.264
-pandas==2.3.3
-interruptingcow==0.8
 pytest==9.2.0

@@ -35,8 +35,6 @@ def get_allocation_overlap_dict(data):
     ALLOCATION_OVERLAP = {}
 
     ACTORS = get_actors_dict(data)
-    CHANNELS = get_channels_dict(data)
-
     # Get all unique actor pairs
     for a1, a2 in combinations([a for a in ACTORS], 2):
         # Find common machines

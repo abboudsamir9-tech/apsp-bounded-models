@@ -1,5 +1,8 @@
-import os
-from combinatorial_optimization_tools import *
+import json
+import re
+
+from docplex.mp.model import Model
+from docplex.mp.utils import DOcplexException
 from models.utilities import APSPModelData
 
 def verify_solution(identifier, graph_path, graph_name, results_path, reference_objective=None):
@@ -104,8 +107,8 @@ def verify_solution(identifier, graph_path, graph_name, results_path, reference_
             sub_path = results_path + graph_name + "/" + graph_name + "_" + identifier + "_primal_sub" + ".json"
 
             with open(master_path, 'r') as file:
-                data = json.load(file)
-            master_result_data = data
+                # Preserve the existing requirement for a parseable master export.
+                json.load(file)
 
             with open(sub_path, 'r') as file:
                 data = json.load(file)
@@ -197,7 +200,7 @@ def verify_solution(identifier, graph_path, graph_name, results_path, reference_
                         for t in model_data.TASKS:
                             if t not in start_times:
                                 start_times[t] = 0
-    except:
+    except (OSError, ValueError, KeyError, TypeError, IndexError, AttributeError, ZeroDivisionError):
         # Any missing/malformed artifact is treated as verification failure.
         return 'Verification failed'
     # Verifier fix: the default fills above are nested inside per-variable
@@ -264,7 +267,6 @@ def verify(model_data, identifier, *args):
     if hasattr(res, 'solve_status'):
         if res.solve_status is not None:
             return "verification successful"
-            # return res.solve_details.status
         else:
             return 'Verification Failed'
     else:

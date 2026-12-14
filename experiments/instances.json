@@ -1,0 +1,1378 @@
+{
+  "source": {
+    "repository": "https://github.com/TUE-EE-ES/APSP-toolset",
+    "commit": "9ca72948db1526b48f63e0b614164e73d7c769f9",
+    "path": "benchmark_full/graphs"
+  },
+  "panels": {
+    "example": 1,
+    "pilot": 6,
+    "shortened": 36,
+    "full": 120
+  },
+  "instances": [
+    {
+      "instance": "graph__10-1000-0.10-02_0",
+      "path": "benchmark/graphs/graph__10-1000-0.10-02_0.xml",
+      "group": "10-02",
+      "tasks": 10,
+      "instance_index": 0,
+      "panels": [
+        "full",
+        "shortened",
+        "pilot",
+        "example"
+      ],
+      "sha256": "6dd91b0f590ab525a21d7913431b6d46558a3791e529a906df84869ff54080a0"
+    },
+    {
+      "instance": "graph__10-1000-0.10-02_1",
+      "path": "benchmark/graphs/graph__10-1000-0.10-02_1.xml",
+      "group": "10-02",
+      "tasks": 10,
+      "instance_index": 1,
+      "panels": [
+        "full",
+        "shortened"
+      ],
+      "sha256": "d3468f1ae7415c6cebe44692c21ed4468eebcdac9d3041c9f42dcef69584d17f"
+    },
+    {
+      "instance": "graph__10-1000-0.10-02_2",
+      "path": "benchmark/graphs/graph__10-1000-0.10-02_2.xml",
+      "group": "10-02",
+      "tasks": 10,
+      "instance_index": 2,
+      "panels": [
+        "full",
+        "shortened"
+      ],
+      "sha256": "27074c87a175f6ee868c0037ec86c9fccaefd430e6293913ab20d34028dbd583"
+    },
+    {
+      "instance": "graph__10-1000-0.10-02_3",
+      "path": "benchmark/graphs/graph__10-1000-0.10-02_3.xml",
+      "group": "10-02",
+      "tasks": 10,
+      "instance_index": 3,
+      "panels": [
+        "full",
+        "shortened"
+      ],
+      "sha256": "53570c7c0018b27aae678f17e651136c579ec6ac91292f0daab4383b6d6e0766"
+    },
+    {
+      "instance": "graph__10-1000-0.10-02_4",
+      "path": "benchmark/graphs/graph__10-1000-0.10-02_4.xml",
+      "group": "10-02",
+      "tasks": 10,
+      "instance_index": 4,
+      "panels": [
+        "full",
+        "shortened"
+      ],
+      "sha256": "d71c6d980e5d251daca82ef356b91a86c076d41b59368c015261fc3eee44a6b7"
+    },
+    {
+      "instance": "graph__10-1000-0.10-02_5",
+      "path": "benchmark/graphs/graph__10-1000-0.10-02_5.xml",
+      "group": "10-02",
+      "tasks": 10,
+      "instance_index": 5,
+      "panels": [
+        "full",
+        "shortened"
+      ],
+      "sha256": "8742e6021994af8621cbadf1e5e3a84eaac032f6ece3cc97bdf4f1f18353e4b2"
+    },
+    {
+      "instance": "graph__10-1000-0.10-02_6",
+      "path": "benchmark/graphs/graph__10-1000-0.10-02_6.xml",
+      "group": "10-02",
+      "tasks": 10,
+      "instance_index": 6,
+      "panels": [
+        "full"
+      ],
+      "sha256": "df65f07bf3276c547cc7084283425b53af802766bb3940b0b337e09e5fa4ede6"
+    },
+    {
+      "instance": "graph__10-1000-0.10-02_7",
+      "path": "benchmark/graphs/graph__10-1000-0.10-02_7.xml",
+      "group": "10-02",
+      "tasks": 10,
+      "instance_index": 7,
+      "panels": [
+        "full"
+      ],
+      "sha256": "cf924036b149953933c245d8126a6e78fd3493ad4949342869a98f9e109c8f9f"
+    },
+    {
+      "instance": "graph__10-1000-0.10-02_8",
+      "path": "benchmark/graphs/graph__10-1000-0.10-02_8.xml",
+      "group": "10-02",
+      "tasks": 10,
+      "instance_index": 8,
+      "panels": [
+        "full"
+      ],
+      "sha256": "9eb229a25f7e28f31be9d82feb11490d3b7dea73b43362c966096363a2df4562"
+    },
+    {
+      "instance": "graph__10-1000-0.10-02_9",
+      "path": "benchmark/graphs/graph__10-1000-0.10-02_9.xml",
+      "group": "10-02",
+      "tasks": 10,
+      "instance_index": 9,
+      "panels": [
+        "full"
+      ],
+      "sha256": "25de9c604ebb826826bdb70614dc5e8a00a256801938e60bfa2a850ff017c156"
+    },
+    {
+      "instance": "graph__10-1000-0.10-02_10",
+      "path": "benchmark/graphs/graph__10-1000-0.10-02_10.xml",
+      "group": "10-02",
+      "tasks": 10,
+      "instance_index": 10,
+      "panels": [
+        "full"
+      ],
+      "sha256": "aaf8ddefddf5516bebb0889eba76ebdb437c519034b145065d7cbc7c872ef6ea"
+    },
+    {
+      "instance": "graph__10-1000-0.10-02_11",
+      "path": "benchmark/graphs/graph__10-1000-0.10-02_11.xml",
+      "group": "10-02",
+      "tasks": 10,
+      "instance_index": 11,
+      "panels": [
+        "full"
+      ],
+      "sha256": "2677155aa480d22d0c516aa51c759251f654adfc33d99008e2e32e011770f13b"
+    },
+    {
+      "instance": "graph__10-1000-0.10-02_12",
+      "path": "benchmark/graphs/graph__10-1000-0.10-02_12.xml",
+      "group": "10-02",
+      "tasks": 10,
+      "instance_index": 12,
+      "panels": [
+        "full"
+      ],
+      "sha256": "28f3622596921af8fbb4ad7939973ae685e2fcdf9808ca0806f1038d086ba2a1"
+    },
+    {
+      "instance": "graph__10-1000-0.10-02_13",
+      "path": "benchmark/graphs/graph__10-1000-0.10-02_13.xml",
+      "group": "10-02",
+      "tasks": 10,
+      "instance_index": 13,
+      "panels": [
+        "full"
+      ],
+      "sha256": "382837bd3cbb23cdda19be2918b9966aaf6e9f5871f07b315423b09076e64716"
+    },
+    {
+      "instance": "graph__10-1000-0.10-02_14",
+      "path": "benchmark/graphs/graph__10-1000-0.10-02_14.xml",
+      "group": "10-02",
+      "tasks": 10,
+      "instance_index": 14,
+      "panels": [
+        "full"
+      ],
+      "sha256": "f0086771efd6b3a46c35de0c1cbc7fcad67e49d343fe82f91428728ef33fa551"
+    },
+    {
+      "instance": "graph__10-1000-0.10-02_15",
+      "path": "benchmark/graphs/graph__10-1000-0.10-02_15.xml",
+      "group": "10-02",
+      "tasks": 10,
+      "instance_index": 15,
+      "panels": [
+        "full"
+      ],
+      "sha256": "ffec6ca8547ae779acfe6d1de140a9653075f324188be1202c957cca3861a112"
+    },
+    {
+      "instance": "graph__10-1000-0.10-02_16",
+      "path": "benchmark/graphs/graph__10-1000-0.10-02_16.xml",
+      "group": "10-02",
+      "tasks": 10,
+      "instance_index": 16,
+      "panels": [
+        "full"
+      ],
+      "sha256": "db97f9e2eb30ceb994c6528baaa9e505da23b78ba5082af6447cc998006c8bab"
+    },
+    {
+      "instance": "graph__10-1000-0.10-02_17",
+      "path": "benchmark/graphs/graph__10-1000-0.10-02_17.xml",
+      "group": "10-02",
+      "tasks": 10,
+      "instance_index": 17,
+      "panels": [
+        "full"
+      ],
+      "sha256": "de830dd38ffb505d50ededa4da8e5725237f7c996198b7e88a8df3d26fc7fba6"
+    },
+    {
+      "instance": "graph__10-1000-0.10-02_18",
+      "path": "benchmark/graphs/graph__10-1000-0.10-02_18.xml",
+      "group": "10-02",
+      "tasks": 10,
+      "instance_index": 18,
+      "panels": [
+        "full"
+      ],
+      "sha256": "fe669e4e7e2ad56888fca711c3321fcdeca3d05b38c8e6784dbf9a800b2c7701"
+    },
+    {
+      "instance": "graph__10-1000-0.10-02_19",
+      "path": "benchmark/graphs/graph__10-1000-0.10-02_19.xml",
+      "group": "10-02",
+      "tasks": 10,
+      "instance_index": 19,
+      "panels": [
+        "full"
+      ],
+      "sha256": "76a448d10c7e7841d653d7404dacee4212133dcb5e34ce8922bb014bc961e7de"
+    },
+    {
+      "instance": "graph__10-1000-0.10-03_0",
+      "path": "benchmark/graphs/graph__10-1000-0.10-03_0.xml",
+      "group": "10-03",
+      "tasks": 10,
+      "instance_index": 0,
+      "panels": [
+        "full",
+        "shortened",
+        "pilot"
+      ],
+      "sha256": "e65bf35c9ce547474bd9506fc324a694f5e3e375783c150cb138f8963adcf657"
+    },
+    {
+      "instance": "graph__10-1000-0.10-03_1",
+      "path": "benchmark/graphs/graph__10-1000-0.10-03_1.xml",
+      "group": "10-03",
+      "tasks": 10,
+      "instance_index": 1,
+      "panels": [
+        "full",
+        "shortened"
+      ],
+      "sha256": "00e31a9ef920958950f826298f08b96b29ee7bb08b4486572e424705e9e24a24"
+    },
+    {
+      "instance": "graph__10-1000-0.10-03_2",
+      "path": "benchmark/graphs/graph__10-1000-0.10-03_2.xml",
+      "group": "10-03",
+      "tasks": 10,
+      "instance_index": 2,
+      "panels": [
+        "full",
+        "shortened"
+      ],
+      "sha256": "9264007a9a59c619e91e2337bc9fe0093f69fac4440ca2fde8192decb4092296"
+    },
+    {
+      "instance": "graph__10-1000-0.10-03_3",
+      "path": "benchmark/graphs/graph__10-1000-0.10-03_3.xml",
+      "group": "10-03",
+      "tasks": 10,
+      "instance_index": 3,
+      "panels": [
+        "full",
+        "shortened"
+      ],
+      "sha256": "7fee844d3a1417fc41b5860aa7bcb6f6f989204abc463d2e8e532b093f4317ac"
+    },
+    {
+      "instance": "graph__10-1000-0.10-03_4",
+      "path": "benchmark/graphs/graph__10-1000-0.10-03_4.xml",
+      "group": "10-03",
+      "tasks": 10,
+      "instance_index": 4,
+      "panels": [
+        "full",
+        "shortened"
+      ],
+      "sha256": "34ac12b86d327beec0292542502b8b2e3e1ca8f8ab658b8fd554f0b971a095c1"
+    },
+    {
+      "instance": "graph__10-1000-0.10-03_5",
+      "path": "benchmark/graphs/graph__10-1000-0.10-03_5.xml",
+      "group": "10-03",
+      "tasks": 10,
+      "instance_index": 5,
+      "panels": [
+        "full",
+        "shortened"
+      ],
+      "sha256": "d8bf1454b2754808c8f9e64cbb4da8e8fcfe425802ff332f4f94761c2ad7ede6"
+    },
+    {
+      "instance": "graph__10-1000-0.10-03_6",
+      "path": "benchmark/graphs/graph__10-1000-0.10-03_6.xml",
+      "group": "10-03",
+      "tasks": 10,
+      "instance_index": 6,
+      "panels": [
+        "full"
+      ],
+      "sha256": "1531f35355248c8cecc3e3c8264b270af48b883f358766a3b71815f1769514df"
+    },
+    {
+      "instance": "graph__10-1000-0.10-03_7",
+      "path": "benchmark/graphs/graph__10-1000-0.10-03_7.xml",
+      "group": "10-03",
+      "tasks": 10,
+      "instance_index": 7,
+      "panels": [
+        "full"
+      ],
+      "sha256": "b35755dfd309599b14004b687eba3d75e17453039b7675e06f37e504b3648519"
+    },
+    {
+      "instance": "graph__10-1000-0.10-03_8",
+      "path": "benchmark/graphs/graph__10-1000-0.10-03_8.xml",
+      "group": "10-03",
+      "tasks": 10,
+      "instance_index": 8,
+      "panels": [
+        "full"
+      ],
+      "sha256": "1250eb43322a9113e817dd3efa0956105b1ce2005ab116bd14e684b1861477c7"
+    },
+    {
+      "instance": "graph__10-1000-0.10-03_9",
+      "path": "benchmark/graphs/graph__10-1000-0.10-03_9.xml",
+      "group": "10-03",
+      "tasks": 10,
+      "instance_index": 9,
+      "panels": [
+        "full"
+      ],
+      "sha256": "be1c30234b6ec3ddd5f38b815128a9f65bad9ff2663e5eb27dfd00ff051e68e2"
+    },
+    {
+      "instance": "graph__10-1000-0.10-03_10",
+      "path": "benchmark/graphs/graph__10-1000-0.10-03_10.xml",
+      "group": "10-03",
+      "tasks": 10,
+      "instance_index": 10,
+      "panels": [
+        "full"
+      ],
+      "sha256": "a62797a16d85bc69f536ad79acc566ecdd33fb759c0a467fa91d61d944837a53"
+    },
+    {
+      "instance": "graph__10-1000-0.10-03_11",
+      "path": "benchmark/graphs/graph__10-1000-0.10-03_11.xml",
+      "group": "10-03",
+      "tasks": 10,
+      "instance_index": 11,
+      "panels": [
+        "full"
+      ],
+      "sha256": "e0d62ba8982fc40226e06d4b7dea14b5ce1ea1f62686b061bf16ee047d0c0bc8"
+    },
+    {
+      "instance": "graph__10-1000-0.10-03_12",
+      "path": "benchmark/graphs/graph__10-1000-0.10-03_12.xml",
+      "group": "10-03",
+      "tasks": 10,
+      "instance_index": 12,
+      "panels": [
+        "full"
+      ],
+      "sha256": "c626b58b0e260f9fec1baf69898d162b8b19b7e486ea03d682c6aface1c39cd3"
+    },
+    {
+      "instance": "graph__10-1000-0.10-03_13",
+      "path": "benchmark/graphs/graph__10-1000-0.10-03_13.xml",
+      "group": "10-03",
+      "tasks": 10,
+      "instance_index": 13,
+      "panels": [
+        "full"
+      ],
+      "sha256": "abe01929c21b6ffbc58e7c02ba8f0de95f28990615e306072489a235f21d3bc9"
+    },
+    {
+      "instance": "graph__10-1000-0.10-03_14",
+      "path": "benchmark/graphs/graph__10-1000-0.10-03_14.xml",
+      "group": "10-03",
+      "tasks": 10,
+      "instance_index": 14,
+      "panels": [
+        "full"
+      ],
+      "sha256": "627e968f99e4e46d24ee3f4bd8b73099de77b633f6b99da7994cd959893c544a"
+    },
+    {
+      "instance": "graph__10-1000-0.10-03_15",
+      "path": "benchmark/graphs/graph__10-1000-0.10-03_15.xml",
+      "group": "10-03",
+      "tasks": 10,
+      "instance_index": 15,
+      "panels": [
+        "full"
+      ],
+      "sha256": "28e63b45e98aa67623eba3f4ab987cbe02fdebb7c78107627b85147c578fc5a2"
+    },
+    {
+      "instance": "graph__10-1000-0.10-03_16",
+      "path": "benchmark/graphs/graph__10-1000-0.10-03_16.xml",
+      "group": "10-03",
+      "tasks": 10,
+      "instance_index": 16,
+      "panels": [
+        "full"
+      ],
+      "sha256": "c1b5381153dc9676ef5aaf7d6db6380a0d8b64dddcedc3aae571e14ee8f0c78b"
+    },
+    {
+      "instance": "graph__10-1000-0.10-03_17",
+      "path": "benchmark/graphs/graph__10-1000-0.10-03_17.xml",
+      "group": "10-03",
+      "tasks": 10,
+      "instance_index": 17,
+      "panels": [
+        "full"
+      ],
+      "sha256": "3d9d2b394ea4c1d6ce858b5dcd904d59d46cfa7d5cad520d332baef90e7225ee"
+    },
+    {
+      "instance": "graph__10-1000-0.10-03_18",
+      "path": "benchmark/graphs/graph__10-1000-0.10-03_18.xml",
+      "group": "10-03",
+      "tasks": 10,
+      "instance_index": 18,
+      "panels": [
+        "full"
+      ],
+      "sha256": "c9f85d4f340d739f6495253540832ede70f8910f2021d96956bb9bfa6009888a"
+    },
+    {
+      "instance": "graph__10-1000-0.10-03_19",
+      "path": "benchmark/graphs/graph__10-1000-0.10-03_19.xml",
+      "group": "10-03",
+      "tasks": 10,
+      "instance_index": 19,
+      "panels": [
+        "full"
+      ],
+      "sha256": "3adce92f41de8a63658dceca890ecbc0a487f59e568dbeeda484ef74b1a2fe6f"
+    },
+    {
+      "instance": "graph__10-1000-0.10-04_0",
+      "path": "benchmark/graphs/graph__10-1000-0.10-04_0.xml",
+      "group": "10-04",
+      "tasks": 10,
+      "instance_index": 0,
+      "panels": [
+        "full",
+        "shortened",
+        "pilot"
+      ],
+      "sha256": "e42ab8af86318b6ba979d00b3f03754f90206193eae7ea6e214e8556b28fa5bf"
+    },
+    {
+      "instance": "graph__10-1000-0.10-04_1",
+      "path": "benchmark/graphs/graph__10-1000-0.10-04_1.xml",
+      "group": "10-04",
+      "tasks": 10,
+      "instance_index": 1,
+      "panels": [
+        "full",
+        "shortened"
+      ],
+      "sha256": "fee9ae0f0be5dfda65574980975ab440127898692382805d2a6095c340e93a5a"
+    },
+    {
+      "instance": "graph__10-1000-0.10-04_2",
+      "path": "benchmark/graphs/graph__10-1000-0.10-04_2.xml",
+      "group": "10-04",
+      "tasks": 10,
+      "instance_index": 2,
+      "panels": [
+        "full",
+        "shortened"
+      ],
+      "sha256": "940ae26cd2ca09bffe3e6209c066c8a3d709273686914c4d1bb0935afe0f816c"
+    },
+    {
+      "instance": "graph__10-1000-0.10-04_3",
+      "path": "benchmark/graphs/graph__10-1000-0.10-04_3.xml",
+      "group": "10-04",
+      "tasks": 10,
+      "instance_index": 3,
+      "panels": [
+        "full",
+        "shortened"
+      ],
+      "sha256": "1f95fded270e46fe563fa01b02170f5cfc0bdb167f9f798f201c70cfe31d0fa7"
+    },
+    {
+      "instance": "graph__10-1000-0.10-04_4",
+      "path": "benchmark/graphs/graph__10-1000-0.10-04_4.xml",
+      "group": "10-04",
+      "tasks": 10,
+      "instance_index": 4,
+      "panels": [
+        "full",
+        "shortened"
+      ],
+      "sha256": "45c614ed5703436db906e73cf38aa229f8b7e5fcc2941a604a6aa5c14c389416"
+    },
+    {
+      "instance": "graph__10-1000-0.10-04_5",
+      "path": "benchmark/graphs/graph__10-1000-0.10-04_5.xml",
+      "group": "10-04",
+      "tasks": 10,
+      "instance_index": 5,
+      "panels": [
+        "full",
+        "shortened"
+      ],
+      "sha256": "ce5b0a4e5a3acc66ca7af6e6348d922c0ea597ac3f7a87c5ab527ac56c2c1ea3"
+    },
+    {
+      "instance": "graph__10-1000-0.10-04_6",
+      "path": "benchmark/graphs/graph__10-1000-0.10-04_6.xml",
+      "group": "10-04",
+      "tasks": 10,
+      "instance_index": 6,
+      "panels": [
+        "full"
+      ],
+      "sha256": "79b9bb0ab2c252bfbcf5a23131dc0e51294c3ab927395427daed45d27d19dad5"
+    },
+    {
+      "instance": "graph__10-1000-0.10-04_7",
+      "path": "benchmark/graphs/graph__10-1000-0.10-04_7.xml",
+      "group": "10-04",
+      "tasks": 10,
+      "instance_index": 7,
+      "panels": [
+        "full"
+      ],
+      "sha256": "13672caeda8a79b0532be05a157e0010ad0f6d03aa305aaf797cbd1cdd1ae3fb"
+    },
+    {
+      "instance": "graph__10-1000-0.10-04_8",
+      "path": "benchmark/graphs/graph__10-1000-0.10-04_8.xml",
+      "group": "10-04",
+      "tasks": 10,
+      "instance_index": 8,
+      "panels": [
+        "full"
+      ],
+      "sha256": "13b2188e6eac1eff230452a972178309b5772cd15a602f4ec502e00bfc9c3d83"
+    },
+    {
+      "instance": "graph__10-1000-0.10-04_9",
+      "path": "benchmark/graphs/graph__10-1000-0.10-04_9.xml",
+      "group": "10-04",
+      "tasks": 10,
+      "instance_index": 9,
+      "panels": [
+        "full"
+      ],
+      "sha256": "1d81327cc3f6eac431661d860b3d988d5f4c30072a5b9fb9fa136da22d412018"
+    },
+    {
+      "instance": "graph__10-1000-0.10-04_10",
+      "path": "benchmark/graphs/graph__10-1000-0.10-04_10.xml",
+      "group": "10-04",
+      "tasks": 10,
+      "instance_index": 10,
+      "panels": [
+        "full"
+      ],
+      "sha256": "06baee1d05645f7f8dc124b3efebf5842ef91c232fa8c21d85f811027e98e988"
+    },
+    {
+      "instance": "graph__10-1000-0.10-04_11",
+      "path": "benchmark/graphs/graph__10-1000-0.10-04_11.xml",
+      "group": "10-04",
+      "tasks": 10,
+      "instance_index": 11,
+      "panels": [
+        "full"
+      ],
+      "sha256": "ef0b7dae503db4dd1cf3f8cf373f495f11ca54d21a82f749456601fccf9eed31"
+    },
+    {
+      "instance": "graph__10-1000-0.10-04_12",
+      "path": "benchmark/graphs/graph__10-1000-0.10-04_12.xml",
+      "group": "10-04",
+      "tasks": 10,
+      "instance_index": 12,
+      "panels": [
+        "full"
+      ],
+      "sha256": "415bef85cbcc87dcb6d5cae99835f66349f1a7e5a02447f177c3a4e6219cfbc7"
+    },
+    {
+      "instance": "graph__10-1000-0.10-04_13",
+      "path": "benchmark/graphs/graph__10-1000-0.10-04_13.xml",
+      "group": "10-04",
+      "tasks": 10,
+      "instance_index": 13,
+      "panels": [
+        "full"
+      ],
+      "sha256": "3b3a0839d9287b7015829a03adf61694f111ea3f21f98d7c10f9c3571694e69c"
+    },
+    {
+      "instance": "graph__10-1000-0.10-04_14",
+      "path": "benchmark/graphs/graph__10-1000-0.10-04_14.xml",
+      "group": "10-04",
+      "tasks": 10,
+      "instance_index": 14,
+      "panels": [
+        "full"
+      ],
+      "sha256": "334103457472d3d846a3790c147a92c38fb68d221b0746409f87e6ce4eb01f68"
+    },
+    {
+      "instance": "graph__10-1000-0.10-04_15",
+      "path": "benchmark/graphs/graph__10-1000-0.10-04_15.xml",
+      "group": "10-04",
+      "tasks": 10,
+      "instance_index": 15,
+      "panels": [
+        "full"
+      ],
+      "sha256": "31c3f128cbacc168e2118e931d5aff6e8e626d34c715d0481f005a44955e82ef"
+    },
+    {
+      "instance": "graph__10-1000-0.10-04_16",
+      "path": "benchmark/graphs/graph__10-1000-0.10-04_16.xml",
+      "group": "10-04",
+      "tasks": 10,
+      "instance_index": 16,
+      "panels": [
+        "full"
+      ],
+      "sha256": "2aee0ad2941892682cc66c4ec1767e9cb8fc3b3509c9c0ddc0fa251d8df77ddc"
+    },
+    {
+      "instance": "graph__10-1000-0.10-04_17",
+      "path": "benchmark/graphs/graph__10-1000-0.10-04_17.xml",
+      "group": "10-04",
+      "tasks": 10,
+      "instance_index": 17,
+      "panels": [
+        "full"
+      ],
+      "sha256": "13e88b8589bdab5cc778e5933ab77e678e572f6df4bada9bcf2aeff060a67acb"
+    },
+    {
+      "instance": "graph__10-1000-0.10-04_18",
+      "path": "benchmark/graphs/graph__10-1000-0.10-04_18.xml",
+      "group": "10-04",
+      "tasks": 10,
+      "instance_index": 18,
+      "panels": [
+        "full"
+      ],
+      "sha256": "1fd2e744a153c471cb80093210d0d6e963e68e96ee34ffc41d121e96ee39756a"
+    },
+    {
+      "instance": "graph__10-1000-0.10-04_19",
+      "path": "benchmark/graphs/graph__10-1000-0.10-04_19.xml",
+      "group": "10-04",
+      "tasks": 10,
+      "instance_index": 19,
+      "panels": [
+        "full"
+      ],
+      "sha256": "a732381e6fae72227597f07361bba8eeb3db33fa63c11b9201d0797d4b89b32d"
+    },
+    {
+      "instance": "graph__15-1000-0.10-02_0",
+      "path": "benchmark/graphs/graph__15-1000-0.10-02_0.xml",
+      "group": "15-02",
+      "tasks": 15,
+      "instance_index": 0,
+      "panels": [
+        "full",
+        "shortened",
+        "pilot"
+      ],
+      "sha256": "da47f6440fdf619e08d14e2bb6301056a16c85d4fd333f7ecdddf20ce6b1ed26"
+    },
+    {
+      "instance": "graph__15-1000-0.10-02_1",
+      "path": "benchmark/graphs/graph__15-1000-0.10-02_1.xml",
+      "group": "15-02",
+      "tasks": 15,
+      "instance_index": 1,
+      "panels": [
+        "full",
+        "shortened"
+      ],
+      "sha256": "b243764479b9eb332633020a65ec4fcc360b26ce23e3064749bd506da077b8dd"
+    },
+    {
+      "instance": "graph__15-1000-0.10-02_2",
+      "path": "benchmark/graphs/graph__15-1000-0.10-02_2.xml",
+      "group": "15-02",
+      "tasks": 15,
+      "instance_index": 2,
+      "panels": [
+        "full",
+        "shortened"
+      ],
+      "sha256": "d74982cce93f97a310850b3532af9dd3c7b37314fbff28e5217e5e17342d7a5a"
+    },
+    {
+      "instance": "graph__15-1000-0.10-02_3",
+      "path": "benchmark/graphs/graph__15-1000-0.10-02_3.xml",
+      "group": "15-02",
+      "tasks": 15,
+      "instance_index": 3,
+      "panels": [
+        "full",
+        "shortened"
+      ],
+      "sha256": "f99bc38c2f0ec09a02fa878851603c204025d5c7f3adfb05b170c61ce7fa1efe"
+    },
+    {
+      "instance": "graph__15-1000-0.10-02_4",
+      "path": "benchmark/graphs/graph__15-1000-0.10-02_4.xml",
+      "group": "15-02",
+      "tasks": 15,
+      "instance_index": 4,
+      "panels": [
+        "full",
+        "shortened"
+      ],
+      "sha256": "43b0489951fb16d803080b99e525aee255b1896a3280cb87295914475fa5a099"
+    },
+    {
+      "instance": "graph__15-1000-0.10-02_5",
+      "path": "benchmark/graphs/graph__15-1000-0.10-02_5.xml",
+      "group": "15-02",
+      "tasks": 15,
+      "instance_index": 5,
+      "panels": [
+        "full",
+        "shortened"
+      ],
+      "sha256": "7db893868db3cc9cd3ed3d89f189059e8c8c32dc15905b51f942ef3a4f877b0e"
+    },
+    {
+      "instance": "graph__15-1000-0.10-02_6",
+      "path": "benchmark/graphs/graph__15-1000-0.10-02_6.xml",
+      "group": "15-02",
+      "tasks": 15,
+      "instance_index": 6,
+      "panels": [
+        "full"
+      ],
+      "sha256": "f54ef44a2c948d7561f8cf08d69c22e6887a47124c9afe0931ad3aa8cc776285"
+    },
+    {
+      "instance": "graph__15-1000-0.10-02_7",
+      "path": "benchmark/graphs/graph__15-1000-0.10-02_7.xml",
+      "group": "15-02",
+      "tasks": 15,
+      "instance_index": 7,
+      "panels": [
+        "full"
+      ],
+      "sha256": "72f19f5cd84772ff72846e8367bc77ad5fa79ecf60f3019125b0907e0c2cb3e1"
+    },
+    {
+      "instance": "graph__15-1000-0.10-02_8",
+      "path": "benchmark/graphs/graph__15-1000-0.10-02_8.xml",
+      "group": "15-02",
+      "tasks": 15,
+      "instance_index": 8,
+      "panels": [
+        "full"
+      ],
+      "sha256": "961f55dabaffa7bed2227a5449a75baff9900c6e00630baecf9fefbc836c4335"
+    },
+    {
+      "instance": "graph__15-1000-0.10-02_9",
+      "path": "benchmark/graphs/graph__15-1000-0.10-02_9.xml",
+      "group": "15-02",
+      "tasks": 15,
+      "instance_index": 9,
+      "panels": [
+        "full"
+      ],
+      "sha256": "805735b9980fbf11574437db76711b80b51c54e46ac71397cf6d1ff4e3e89724"
+    },
+    {
+      "instance": "graph__15-1000-0.10-02_10",
+      "path": "benchmark/graphs/graph__15-1000-0.10-02_10.xml",
+      "group": "15-02",
+      "tasks": 15,
+      "instance_index": 10,
+      "panels": [
+        "full"
+      ],
+      "sha256": "3da3ffa9892eb4bcaec85885517dc8743d30129eccbddee401380abd8259be04"
+    },
+    {
+      "instance": "graph__15-1000-0.10-02_11",
+      "path": "benchmark/graphs/graph__15-1000-0.10-02_11.xml",
+      "group": "15-02",
+      "tasks": 15,
+      "instance_index": 11,
+      "panels": [
+        "full"
+      ],
+      "sha256": "df272871c301edaa834bd468eb4a16addb77b26dcca6081acd99dac6a1f06a0a"
+    },
+    {
+      "instance": "graph__15-1000-0.10-02_12",
+      "path": "benchmark/graphs/graph__15-1000-0.10-02_12.xml",
+      "group": "15-02",
+      "tasks": 15,
+      "instance_index": 12,
+      "panels": [
+        "full"
+      ],
+      "sha256": "0000a3dc6e6b82ae16d4a2111bf39f2643e49212f9eb8790f22949f088c4d9f2"
+    },
+    {
+      "instance": "graph__15-1000-0.10-02_13",
+      "path": "benchmark/graphs/graph__15-1000-0.10-02_13.xml",
+      "group": "15-02",
+      "tasks": 15,
+      "instance_index": 13,
+      "panels": [
+        "full"
+      ],
+      "sha256": "4d4d2ec25426eaf0bb8b7f8fda27671373f73cfb4dd483b8e096e079c9e76b3d"
+    },
+    {
+      "instance": "graph__15-1000-0.10-02_14",
+      "path": "benchmark/graphs/graph__15-1000-0.10-02_14.xml",
+      "group": "15-02",
+      "tasks": 15,
+      "instance_index": 14,
+      "panels": [
+        "full"
+      ],
+      "sha256": "fa9eccef7cf341a224c9bb37ccf7a77bba3bc1a9eed1418f581914d099d2bd42"
+    },
+    {
+      "instance": "graph__15-1000-0.10-02_15",
+      "path": "benchmark/graphs/graph__15-1000-0.10-02_15.xml",
+      "group": "15-02",
+      "tasks": 15,
+      "instance_index": 15,
+      "panels": [
+        "full"
+      ],
+      "sha256": "f5813c04d650366d128188af6caa26440bade55a6dcfc0969bcc6c209193bb68"
+    },
+    {
+      "instance": "graph__15-1000-0.10-02_16",
+      "path": "benchmark/graphs/graph__15-1000-0.10-02_16.xml",
+      "group": "15-02",
+      "tasks": 15,
+      "instance_index": 16,
+      "panels": [
+        "full"
+      ],
+      "sha256": "e3b9cfa4cd4e4b83a0aaae741bb55e7ed8bc3bdb05b7d4102bcfa88f927e31a3"
+    },
+    {
+      "instance": "graph__15-1000-0.10-02_17",
+      "path": "benchmark/graphs/graph__15-1000-0.10-02_17.xml",
+      "group": "15-02",
+      "tasks": 15,
+      "instance_index": 17,
+      "panels": [
+        "full"
+      ],
+      "sha256": "1b38839f5de7a5a985f2e1ae546c13b870c6c0b4229daa089ff31f95abc92f3c"
+    },
+    {
+      "instance": "graph__15-1000-0.10-02_18",
+      "path": "benchmark/graphs/graph__15-1000-0.10-02_18.xml",
+      "group": "15-02",
+      "tasks": 15,
+      "instance_index": 18,
+      "panels": [
+        "full"
+      ],
+      "sha256": "3b6cd51463c6925822e29dfd635436df601565a3d5b98bf074b9e8bf0a4cea38"
+    },
+    {
+      "instance": "graph__15-1000-0.10-02_19",
+      "path": "benchmark/graphs/graph__15-1000-0.10-02_19.xml",
+      "group": "15-02",
+      "tasks": 15,
+      "instance_index": 19,
+      "panels": [
+        "full"
+      ],
+      "sha256": "83ebf9b5374e158af5324a8b76d2d276922d00e76752893d8f4e5a0a5aadd394"
+    },
+    {
+      "instance": "graph__15-1000-0.10-03_0",
+      "path": "benchmark/graphs/graph__15-1000-0.10-03_0.xml",
+      "group": "15-03",
+      "tasks": 15,
+      "instance_index": 0,
+      "panels": [
+        "full",
+        "shortened",
+        "pilot"
+      ],
+      "sha256": "0bb7fb4548ae23dabc6a0e7c72dd0f1278e563d33e5beb76720e6389c8764897"
+    },
+    {
+      "instance": "graph__15-1000-0.10-03_1",
+      "path": "benchmark/graphs/graph__15-1000-0.10-03_1.xml",
+      "group": "15-03",
+      "tasks": 15,
+      "instance_index": 1,
+      "panels": [
+        "full",
+        "shortened"
+      ],
+      "sha256": "96c15332ce1a5a8397aab7f769643bc0cc200a87939b25bf42fafef3016650ae"
+    },
+    {
+      "instance": "graph__15-1000-0.10-03_2",
+      "path": "benchmark/graphs/graph__15-1000-0.10-03_2.xml",
+      "group": "15-03",
+      "tasks": 15,
+      "instance_index": 2,
+      "panels": [
+        "full",
+        "shortened"
+      ],
+      "sha256": "b4afa13242ce7d9b3380c25aee7c9780724527495ead2890e477ac4e2da9ef4b"
+    },
+    {
+      "instance": "graph__15-1000-0.10-03_3",
+      "path": "benchmark/graphs/graph__15-1000-0.10-03_3.xml",
+      "group": "15-03",
+      "tasks": 15,
+      "instance_index": 3,
+      "panels": [
+        "full",
+        "shortened"
+      ],
+      "sha256": "50c769106bd0b94608cb478e4fb6a8e60527f64a5485d06902da8c3fd82893a7"
+    },
+    {
+      "instance": "graph__15-1000-0.10-03_4",
+      "path": "benchmark/graphs/graph__15-1000-0.10-03_4.xml",
+      "group": "15-03",
+      "tasks": 15,
+      "instance_index": 4,
+      "panels": [
+        "full",
+        "shortened"
+      ],
+      "sha256": "3f6088564b28867c4eee5fdba59927ab2513b3d9bf245ec553695565f945cd70"
+    },
+    {
+      "instance": "graph__15-1000-0.10-03_5",
+      "path": "benchmark/graphs/graph__15-1000-0.10-03_5.xml",
+      "group": "15-03",
+      "tasks": 15,
+      "instance_index": 5,
+      "panels": [
+        "full",
+        "shortened"
+      ],
+      "sha256": "4e88d6a381ab180102b186c983a2ddc94f92c8d34ec672a37fa024b80d33c90d"
+    },
+    {
+      "instance": "graph__15-1000-0.10-03_6",
+      "path": "benchmark/graphs/graph__15-1000-0.10-03_6.xml",
+      "group": "15-03",
+      "tasks": 15,
+      "instance_index": 6,
+      "panels": [
+        "full"
+      ],
+      "sha256": "778eb5a630b4d9920426e585d654f20d0c6c67512ec3d18014d7719010171601"
+    },
+    {
+      "instance": "graph__15-1000-0.10-03_7",
+      "path": "benchmark/graphs/graph__15-1000-0.10-03_7.xml",
+      "group": "15-03",
+      "tasks": 15,
+      "instance_index": 7,
+      "panels": [
+        "full"
+      ],
+      "sha256": "f3015d35d63449a127172f220070212089a0600b8193b6c02a5526bb88c5d339"
+    },
+    {
+      "instance": "graph__15-1000-0.10-03_8",
+      "path": "benchmark/graphs/graph__15-1000-0.10-03_8.xml",
+      "group": "15-03",
+      "tasks": 15,
+      "instance_index": 8,
+      "panels": [
+        "full"
+      ],
+      "sha256": "c7624750f848814eaf2cb87faf6fdd042f0c05f550d7d4faff3ab21ac230e778"
+    },
+    {
+      "instance": "graph__15-1000-0.10-03_9",
+      "path": "benchmark/graphs/graph__15-1000-0.10-03_9.xml",
+      "group": "15-03",
+      "tasks": 15,
+      "instance_index": 9,
+      "panels": [
+        "full"
+      ],
+      "sha256": "0a44973b056fdc122de13d25ee7578c0aed3a80c330ff99b4d511a8c2e143793"
+    },
+    {
+      "instance": "graph__15-1000-0.10-03_10",
+      "path": "benchmark/graphs/graph__15-1000-0.10-03_10.xml",
+      "group": "15-03",
+      "tasks": 15,
+      "instance_index": 10,
+      "panels": [
+        "full"
+      ],
+      "sha256": "a577700e1ce559139399d08971fa245dfe76f7a5a27515f6249461207c48ad70"
+    },
+    {
+      "instance": "graph__15-1000-0.10-03_11",
+      "path": "benchmark/graphs/graph__15-1000-0.10-03_11.xml",
+      "group": "15-03",
+      "tasks": 15,
+      "instance_index": 11,
+      "panels": [
+        "full"
+      ],
+      "sha256": "d477792789d2e2834b8410f695b9a86dd2e0301a46f6f97f29e277dded0ad998"
+    },
+    {
+      "instance": "graph__15-1000-0.10-03_12",
+      "path": "benchmark/graphs/graph__15-1000-0.10-03_12.xml",
+      "group": "15-03",
+      "tasks": 15,
+      "instance_index": 12,
+      "panels": [
+        "full"
+      ],
+      "sha256": "5215292d18c30af173577c462e3a5472591a9e8ac3bd16c554f2a5a1df43410d"
+    },
+    {
+      "instance": "graph__15-1000-0.10-03_13",
+      "path": "benchmark/graphs/graph__15-1000-0.10-03_13.xml",
+      "group": "15-03",
+      "tasks": 15,
+      "instance_index": 13,
+      "panels": [
+        "full"
+      ],
+      "sha256": "a7c5533716e27d7d73caae0cf635e0a7b4e359d25dd79036c7b7e91c06448028"
+    },
+    {
+      "instance": "graph__15-1000-0.10-03_14",
+      "path": "benchmark/graphs/graph__15-1000-0.10-03_14.xml",
+      "group": "15-03",
+      "tasks": 15,
+      "instance_index": 14,
+      "panels": [
+        "full"
+      ],
+      "sha256": "526772b87cbca4cbaba4af37d4cfaf276128c9987f271366e589aedc6462c8bf"
+    },
+    {
+      "instance": "graph__15-1000-0.10-03_15",
+      "path": "benchmark/graphs/graph__15-1000-0.10-03_15.xml",
+      "group": "15-03",
+      "tasks": 15,
+      "instance_index": 15,
+      "panels": [
+        "full"
+      ],
+      "sha256": "a2e1211a785713d7be40817eb144d1345e37159625a41ed71565b845484e50ba"
+    },
+    {
+      "instance": "graph__15-1000-0.10-03_16",
+      "path": "benchmark/graphs/graph__15-1000-0.10-03_16.xml",
+      "group": "15-03",
+      "tasks": 15,
+      "instance_index": 16,
+      "panels": [
+        "full"
+      ],
+      "sha256": "2479c20264241442ac22de249d58a926d5a7e42e89f98d6c9bfdb0d469231d72"
+    },
+    {
+      "instance": "graph__15-1000-0.10-03_17",
+      "path": "benchmark/graphs/graph__15-1000-0.10-03_17.xml",
+      "group": "15-03",
+      "tasks": 15,
+      "instance_index": 17,
+      "panels": [
+        "full"
+      ],
+      "sha256": "1b3914f3c9046bfabf9d93e35b1fc9854a05a24ecd1bf3c7ec6c9926adf9d657"
+    },
+    {
+      "instance": "graph__15-1000-0.10-03_18",
+      "path": "benchmark/graphs/graph__15-1000-0.10-03_18.xml",
+      "group": "15-03",
+      "tasks": 15,
+      "instance_index": 18,
+      "panels": [
+        "full"
+      ],
+      "sha256": "cdc43e312391616df8f93e146211799b26fddd6775ad87426d2572f06d832f65"
+    },
+    {
+      "instance": "graph__15-1000-0.10-03_19",
+      "path": "benchmark/graphs/graph__15-1000-0.10-03_19.xml",
+      "group": "15-03",
+      "tasks": 15,
+      "instance_index": 19,
+      "panels": [
+        "full"
+      ],
+      "sha256": "d53078b9daead31c33200f72dfb9741cafa4e5c1911e442016252c0d28550339"
+    },
+    {
+      "instance": "graph__15-1000-0.10-04_0",
+      "path": "benchmark/graphs/graph__15-1000-0.10-04_0.xml",
+      "group": "15-04",
+      "tasks": 15,
+      "instance_index": 0,
+      "panels": [
+        "full",
+        "shortened",
+        "pilot"
+      ],
+      "sha256": "c5956681bb4f7028f7b88391021fad27f3457f47def70171e334ffa9ee8b5d04"
+    },
+    {
+      "instance": "graph__15-1000-0.10-04_1",
+      "path": "benchmark/graphs/graph__15-1000-0.10-04_1.xml",
+      "group": "15-04",
+      "tasks": 15,
+      "instance_index": 1,
+      "panels": [
+        "full",
+        "shortened"
+      ],
+      "sha256": "134d83e33fbac5b2ffa94a8919463845b6e0472c8a79e0f2fea6f65d38ec2fa4"
+    },
+    {
+      "instance": "graph__15-1000-0.10-04_2",
+      "path": "benchmark/graphs/graph__15-1000-0.10-04_2.xml",
+      "group": "15-04",
+      "tasks": 15,
+      "instance_index": 2,
+      "panels": [
+        "full",
+        "shortened"
+      ],
+      "sha256": "d6b769dc90350e952dedb29858aeaebd8addfb12b28a0f21d8d5a218180339b7"
+    },
+    {
+      "instance": "graph__15-1000-0.10-04_3",
+      "path": "benchmark/graphs/graph__15-1000-0.10-04_3.xml",
+      "group": "15-04",
+      "tasks": 15,
+      "instance_index": 3,
+      "panels": [
+        "full",
+        "shortened"
+      ],
+      "sha256": "bfff6d37eded8a16b01430d829fd1d2912378b5de2e6166f4c522d51f702b843"
+    },
+    {
+      "instance": "graph__15-1000-0.10-04_4",
+      "path": "benchmark/graphs/graph__15-1000-0.10-04_4.xml",
+      "group": "15-04",
+      "tasks": 15,
+      "instance_index": 4,
+      "panels": [
+        "full",
+        "shortened"
+      ],
+      "sha256": "99a550b7c028e30a5f0bcb270fc6c8c39396a9cb80ec92ae74705588770c96d1"
+    },
+    {
+      "instance": "graph__15-1000-0.10-04_5",
+      "path": "benchmark/graphs/graph__15-1000-0.10-04_5.xml",
+      "group": "15-04",
+      "tasks": 15,
+      "instance_index": 5,
+      "panels": [
+        "full",
+        "shortened"
+      ],
+      "sha256": "0ef2802fc1273976447d17b1a0b76b39d5df7a7417983435f138dba1f63ed05d"
+    },
+    {
+      "instance": "graph__15-1000-0.10-04_6",
+      "path": "benchmark/graphs/graph__15-1000-0.10-04_6.xml",
+      "group": "15-04",
+      "tasks": 15,
+      "instance_index": 6,
+      "panels": [
+        "full"
+      ],
+      "sha256": "45df526fd20081935d5f917770a9fc9a7c36172189960cf5de6d8b74de92dc9e"
+    },
+    {
+      "instance": "graph__15-1000-0.10-04_7",
+      "path": "benchmark/graphs/graph__15-1000-0.10-04_7.xml",
+      "group": "15-04",
+      "tasks": 15,
+      "instance_index": 7,
+      "panels": [
+        "full"
+      ],
+      "sha256": "e464d42eb4ad019d3c3c4741f22f221b6ddb4f7f9f70588d035ac1c4a952c4ff"
+    },
+    {
+      "instance": "graph__15-1000-0.10-04_8",
+      "path": "benchmark/graphs/graph__15-1000-0.10-04_8.xml",
+      "group": "15-04",
+      "tasks": 15,
+      "instance_index": 8,
+      "panels": [
+        "full"
+      ],
+      "sha256": "51738ad645e17824775c4267e508a3f4412cee2875f9055bdc4b89f485792f5f"
+    },
+    {
+      "instance": "graph__15-1000-0.10-04_9",
+      "path": "benchmark/graphs/graph__15-1000-0.10-04_9.xml",
+      "group": "15-04",
+      "tasks": 15,
+      "instance_index": 9,
+      "panels": [
+        "full"
+      ],
+      "sha256": "66bc4ed064d15ebdd36cd53c4077abf19df399e4abfe642d8b26a0eb4b6c5a9c"
+    },
+    {
+      "instance": "graph__15-1000-0.10-04_10",
+      "path": "benchmark/graphs/graph__15-1000-0.10-04_10.xml",
+      "group": "15-04",
+      "tasks": 15,
+      "instance_index": 10,
+      "panels": [
+        "full"
+      ],
+      "sha256": "59578ede158da2ecc58e1c52d65e1bcc79e225c11ad4dbea773eb534f7abe3b2"
+    },
+    {
+      "instance": "graph__15-1000-0.10-04_11",
+      "path": "benchmark/graphs/graph__15-1000-0.10-04_11.xml",
+      "group": "15-04",
+      "tasks": 15,
+      "instance_index": 11,
+      "panels": [
+        "full"
+      ],
+      "sha256": "ea7171252ce3fb0f99686451268d9ee1cff214082b1ddcdc43407c89d3b60edd"
+    },
+    {
+      "instance": "graph__15-1000-0.10-04_12",
+      "path": "benchmark/graphs/graph__15-1000-0.10-04_12.xml",
+      "group": "15-04",
+      "tasks": 15,
+      "instance_index": 12,
+      "panels": [
+        "full"
+      ],
+      "sha256": "b803518ade1579013f58cf0a6043ccc6bbd9da5c72ee095d0dcf7097afb2a8ff"
+    },
+    {
+      "instance": "graph__15-1000-0.10-04_13",
+      "path": "benchmark/graphs/graph__15-1000-0.10-04_13.xml",
+      "group": "15-04",
+      "tasks": 15,
+      "instance_index": 13,
+      "panels": [
+        "full"
+      ],
+      "sha256": "68d9a22e5671f52c9edf85b377908ac2383a327f0fc5f3570edc62c1d78437df"
+    },
+    {
+      "instance": "graph__15-1000-0.10-04_14",
+      "path": "benchmark/graphs/graph__15-1000-0.10-04_14.xml",
+      "group": "15-04",
+      "tasks": 15,
+      "instance_index": 14,
+      "panels": [
+        "full"
+      ],
+      "sha256": "7ed0d445e27a95199893cb35e98ae5916f887382d05a14ed33ab4f6e93c73b05"
+    },
+    {
+      "instance": "graph__15-1000-0.10-04_15",
+      "path": "benchmark/graphs/graph__15-1000-0.10-04_15.xml",
+      "group": "15-04",
+      "tasks": 15,
+      "instance_index": 15,
+      "panels": [
+        "full"
+      ],
+      "sha256": "1190888847f79bb1321fa8f5d9ffbac7e7a39adacf84401fd61b4558da3e6fa9"
+    },
+    {
+      "instance": "graph__15-1000-0.10-04_16",
+      "path": "benchmark/graphs/graph__15-1000-0.10-04_16.xml",
+      "group": "15-04",
+      "tasks": 15,
+      "instance_index": 16,
+      "panels": [
+        "full"
+      ],
+      "sha256": "558829f9a1d33b219481b6e11280b25134e6cd615d06649f925704216f2880c3"
+    },
+    {
+      "instance": "graph__15-1000-0.10-04_17",
+      "path": "benchmark/graphs/graph__15-1000-0.10-04_17.xml",
+      "group": "15-04",
+      "tasks": 15,
+      "instance_index": 17,
+      "panels": [
+        "full"
+      ],
+      "sha256": "d095bf05443235291e00481cd6d2a645e8b6c1388e4f705465a6838729da3390"
+    },
+    {
+      "instance": "graph__15-1000-0.10-04_18",
+      "path": "benchmark/graphs/graph__15-1000-0.10-04_18.xml",
+      "group": "15-04",
+      "tasks": 15,
+      "instance_index": 18,
+      "panels": [
+        "full"
+      ],
+      "sha256": "ef86a998e77525e412e9b479678ee84563f71ff5130b9199476495b913cc2c14"
+    },
+    {
+      "instance": "graph__15-1000-0.10-04_19",
+      "path": "benchmark/graphs/graph__15-1000-0.10-04_19.xml",
+      "group": "15-04",
+      "tasks": 15,
+      "instance_index": 19,
+      "panels": [
+        "full"
+      ],
+      "sha256": "b79fe65222dfd43a31408d009baa327885181dff2ee2b556598ffa969f6d8b24"
+    }
+  ]
+}

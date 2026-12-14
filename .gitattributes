@@ -1,0 +1,5 @@
+benchmark/graphs/*.xml -text
+benchmark/reference/*.csv -text
+results/reference/*.csv -text
+*.png binary
+*.pdf binary

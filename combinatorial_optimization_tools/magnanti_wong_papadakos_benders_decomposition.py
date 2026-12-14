@@ -1,11 +1,19 @@
 import copy
-
-from cplex import CplexError
-
-from .optimization_model import *
-from enum import Enum
+import math
+import os
 import time
-from interruptingcow import timeout
+from abc import ABC, abstractmethod
+
+from cplex.exceptions import CplexError
+from docplex.mp.constants import ObjectiveSense
+from docplex.mp.model import Model
+
+from .optimization_model import CplexModel, hit_time_limit
+
+
+class _DeadlineReached(Exception):
+    """Only an expired decomposition budget triggers this exception."""
+
 
 class MagnantiWongPapadakosBendersDecomposition(ABC):
     def __init__(self, name, master_problem, primal_sub_problem, dual_sub_problem, auxiliary_sub_problem, epsilon=1e-9):
@@ -20,7 +28,10 @@ class MagnantiWongPapadakosBendersDecomposition(ABC):
         self.lower_bound = float('-inf')
         self.epsilon = epsilon
 
-        self.status = "optimal solution"
+        self.status = "not started"
+        self.stage = None
+        self.solver_status = None
+        self.error = None
 
         self.master_problem_extract = None
 
@@ -42,6 +53,7 @@ class MagnantiWongPapadakosBendersDecomposition(ABC):
         self.best_master_problem = None
         self.best_master_problem_extract = None
         self.best_dual_sub_problem = None
+        self.best_auxiliary_sub_problem = None
 
         self.primal_sub_problem = primal_sub_problem
         self.auxiliary_sub_problem = auxiliary_sub_problem
@@ -71,198 +83,112 @@ class MagnantiWongPapadakosBendersDecomposition(ABC):
         """
         self.iterations = iterations
 
-    def solve(self, print_output, log_verbosity=0, time_out=None, log_destination = "", log_file_name = "log"):
-        self.log_verbosity = log_verbosity
-
-        if not print_output:
-            self.log_verbosity = 0
-
-        """
-        Solves the LBBD procedure
-        """
-        start_time = time.time()
+    def solve(self, print_output, log_verbosity=0, time_out=None,
+              log_destination="", log_file_name="log"):
+        self.log_verbosity = log_verbosity if print_output else 0
         self.print_output = print_output
-
-        # Start iterative LBBD procedure.
+        start = time.monotonic()
+        self._deadline = None if time_out is None else start + time_out
+        self.status = "running"
+        self.stage = self.error = self.solver_status = self.iteration = None
+        self.iteration_count = 0
         try:
-            if time_out is None:
-                self.__solve(print_output, log_verbosity, start_time, time_out)
-            else:
-                self.__solve(print_output, log_verbosity, start_time, time_out)
-        except RuntimeError:
-            self.status =  "time limit exceeded"
-        except CplexError:
-            self.status = "solver error"
-            self.write_error_log(log_destination, log_file_name)
-        except Exception as e:
-            print(f"Error during solve: {e}")
-            self.write_error_log(log_destination, log_file_name)
+            self.__solve()
+        except _DeadlineReached:
+            self.status = "time limit exceeded"
+        except Exception as exc:
+            self.status = "solver error" if isinstance(exc, CplexError) else "error"
+            self.error = f"{type(exc).__name__}: {exc}"
+            try:
+                self.write_error_log(log_destination, log_file_name)
+            except Exception as log_exc:
+                self.error += f" (diagnostic export failed: {log_exc})"
+            print(self.error)
+        finally:
+            self.solve_time = time.monotonic() - start
 
-        end_time = time.time()
-        self.solve_time = end_time - start_time
+    def _remaining(self):
+        if self._deadline is None:
+            return None
+        remaining = self._deadline - time.monotonic()
+        if remaining <= 0:
+            raise _DeadlineReached
+        return remaining
 
-    def __solve(self, print_output, log_verbosity, start_time, time_out):
+    def _solve_stage(self, problem):
+        remaining = self._remaining()
+        kwargs = {} if remaining is None else {"time_limit": remaining}
+        problem.solve(print_output=self.log_verbosity == 2, **kwargs)
+        self.solver_status = problem.get_status()
+        if hit_time_limit(self.solver_status):
+            self.status = "time limit exceeded"
+            return False
+        if not problem.is_optimal():
+            self.status = f"{self.stage} {self.solver_status or 'no solution'}"
+            return False
+        if not math.isfinite(problem.get_objective()):
+            raise ValueError(f"Invalid objective from {self.stage}")
+        return True
+
+    def __solve(self):
         for iteration in range(self.iterations):
-
-            # Global timeout check for the full decomposition loop.
-            # Robustness fix: time_out=None means no limit (the original crashed
-            # on None - (float) with a TypeError).
-            if time_out is not None and (time_out - (time.time() - start_time)) <= 0:
-                 raise RuntimeError("Timeout exceeded")
-
-            self.iteration = iteration
-
-            # Build and solve master, then evaluate subproblems for current trial point.
-            if self.log_verbosity == 2:
-                print(
-                    "________________________________________________________ "
-                    + "BENDERS "
-                    + self.name
-                    + " ITERATION "
-                    + str(iteration)
-                    + " ________________________________________________________"
-                )
-
-                print("Adding cuts to " + self.name + "...")
-
-            # Add all Benders cuts (none are available in iteration 0).
-            if iteration > 0:
+            self.stage = "master problem"
+            self.solver_status = None
+            self._remaining()
+            self.iteration = iteration  # Legacy CLI field is a zero-based index.
+            self.iteration_count = iteration + 1  # Includes an interrupted attempt.
+            if iteration:
                 self.__apply_cuts()
-
-            if self.log_verbosity == 2:
-                print(
-                    "Master "
-                    + self.name
-                    + " ITERATION "
-                    + str(iteration)
-                    + " ________________________________________________________"
-                )
-
-            # Solve master problem for current iteration.
-            if time_out is not None:
-                self.master_problem.solve(print_output=self.log_verbosity == 2, time_limit= max(1, time_out - (time.time() - start_time)))
-            else:
-                self.master_problem.solve(print_output=self.log_verbosity == 2)
-
-            self.status = "master problem " + self.master_problem.get_status()
-
-            # Optional per-iteration exports can be enabled for debugging.
-            # self.master_problem.write_solution('benders/benders-new/test/', 'iteration' + str(iteration))
-
-            # Extract trial values from master solution.
+            if not self._solve_stage(self.master_problem):
+                return
             self.__extract_master_problem_results()
 
-            # Rebuild dual subproblem with fixed master trial values.
-            if isinstance(self.dual_sub_problem, OptimizationModel):
-                self.dual_sub_problem.model = Model(self.dual_sub_problem.model.name)
-                self.dual_sub_problem.setup_variables()
-                self.dual_sub_problem.setup_constraints(self.master_problem_extract)
-
-            # Solve dual subproblem.
-            if isinstance(self.dual_sub_problem, OptimizationModel):
-                if self.log_verbosity == 2:
-                    print(
-                        "Sub "
-                        + self.name
-                        + " ITERATION "
-                        + str(iteration)
-                        + " ________________________________________________________"
-                    )
-                # Robustness fix: time_out=None means no limit.
-                if time_out is not None and (time_out - (time.time() - start_time)) <= 0:
-                    raise RuntimeError("Timeout exceeded")
-
-                if time_out is not None:
-                    self.dual_sub_problem.solve(print_output=self.log_verbosity == 2, time_limit= max(1, time_out - (time.time() - start_time)))
-                else:
-                    self.dual_sub_problem.solve(print_output=self.log_verbosity == 2)
-
-                self.status = "dual sub problem " + self.dual_sub_problem.get_status()
-
-            # Update core point after solving the dual subproblem.
+            self.stage = "dual sub problem"
+            self.solver_status = None
+            dual = self.dual_sub_problem
+            dual.model = Model(dual.model.name)
+            dual.setup_variables()
+            dual.setup_constraints(self.master_problem_extract)
+            if not self._solve_stage(dual):
+                return
             self.__calculate_core_point(iteration)
 
-            # Rebuild auxiliary Magnanti-Wong subproblem.
-            if isinstance(self.dual_sub_problem, OptimizationModel):
-                self.auxiliary_sub_problem.model = Model(self.auxiliary_sub_problem.model.name)
-                self.auxiliary_sub_problem.setup_variables()
-                self.auxiliary_sub_problem.setup_constraints(self.master_problem_extract, self.core_point,
-                                                             self.dual_sub_problem.get_objective())
+            self.stage = "aux sub problem"
+            self.solver_status = None
+            aux = self.auxiliary_sub_problem
+            aux.model = Model(aux.model.name)
+            aux.setup_variables()
+            aux.setup_constraints(self.master_problem_extract, self.core_point,
+                                  dual.get_objective())
+            if not self._solve_stage(aux):
+                return
 
-            # Solve auxiliary subproblem to obtain stronger cut multipliers.
-            if isinstance(self.auxiliary_sub_problem, OptimizationModel):
-                if self.log_verbosity == 2:
-                    print(
-                        "Magnanti Sub "
-                        + self.name
-                        + " ITERATION "
-                        + str(iteration)
-                        + " ________________________________________________________"
-                    )
-                # Robustness fix: time_out=None means no limit.
-                if time_out is not None and (time_out - (time.time() - start_time)) <= 0:
-                    raise RuntimeError("Timeout exceeded")
-
-                if time_out is not None:
-                    self.auxiliary_sub_problem.solve(print_output=self.log_verbosity == 2, time_limit= max(1, time_out - (time.time() - start_time)))
-                else:
-                    self.auxiliary_sub_problem.solve(print_output=self.log_verbosity == 2)
-
-                self.status = "aux sub problem " + self.auxiliary_sub_problem.get_status()
-
-
+            master_value = self.master_problem.get_objective()
+            trial_value = dual.get_objective()
             if self.master_problem.model.objective_sense == ObjectiveSense.Maximize:
-                # Master gives UB, dual sub gives LB for maximization.
-                self.upper_bound = self.master_problem.get_objective()
-                current_lb = self.lower_bound
-                self.lower_bound = max(self.lower_bound, self.dual_sub_problem.get_objective())
+                self.upper_bound = master_value
+                self.lower_bound = max(self.lower_bound, trial_value)
+                best = trial_value == self.lower_bound
+            else:
+                self.lower_bound = master_value
+                self.upper_bound = min(self.upper_bound, trial_value)
+                best = trial_value == self.upper_bound
+            if best:
+                self.best_dual_sub_problem = copy.copy(dual)
+                self.best_auxiliary_sub_problem = copy.copy(aux)
+                self.best_master_problem = copy.copy(self.master_problem)
+                self.best_master_problem_extract = copy.copy(self.master_problem_extract)
 
-                if self.lower_bound == self.dual_sub_problem.get_objective():
-                    self.best_dual_sub_problem = copy.copy(self.dual_sub_problem)
-                    self.best_master_problem = copy.copy(self.master_problem)
-                    self.best_master_problem_extract = copy.copy(self.master_problem_extract)
+            self.stage = "convergence"
+            self._remaining()
+            if self.log_verbosity:
+                print(f"Iteration {iteration}: LB={self.lower_bound}, UB={self.upper_bound}")
+            if self.upper_bound - self.lower_bound < self.epsilon:
+                self.status = "optimal solution"
+                return
 
-            elif self.master_problem.model.objective_sense == ObjectiveSense.Minimize:
-                # Mirror of above for minimization.
-                self.upper_bound = min(self.upper_bound, self.dual_sub_problem.get_objective())
-                self.lower_bound = self.master_problem.get_objective()
-
-                if self.upper_bound == self.dual_sub_problem.get_objective():
-                    self.best_dual_sub_problem = copy.copy(self.dual_sub_problem)
-                    self.best_master_problem = copy.copy(self.master_problem)
-                    self.best_master_problem_extract = copy.copy(self.master_problem_extract)
-
-
-            if self.log_verbosity == 1:
-                print("Iteration: " + str(iteration))
-                print("Elapsed time: " + str(round(time.time() - start_time, 2)) + " seconds\n")
-                print("Upperbound: " + str(self.upper_bound))
-                print("Lowerbound: " + str(self.lower_bound))
-                print("Completion: " + str(self.__check_completion(iteration)))
-                print("--------------------------\n")
-
-
-            # Robustness fix: time_out=None means no limit.
-            if time_out is not None and (time_out - (time.time() - start_time)) <= 0:
-                raise RuntimeError("Timeout exceeded")
-
-            if self.__check_completion(iteration):
-                self.iteration_count = iteration
-                break
-
-        if self.iteration >= self.iterations - 1:
-            self.status = "iteration limit exceeded"
-
-    def __check_completion(self, i):
-        """
-        Check if LBBD procedure can finish
-        """
-        # Stop when optimality gap is within epsilon.
-        if self.upper_bound - self.lower_bound < self.epsilon:
-            self.status = "optimal solution"
-            return True
-        else:
-            return False
+        # The loop falls through only after every allowed attempt failed to converge.
+        self.status = "iteration limit exceeded"
 
     @abstractmethod
     def __extract_master_problem_results(self):
@@ -287,8 +213,10 @@ class MagnantiWongPapadakosBendersDecomposition(ABC):
 
     def get_objective(self):
         """
-        Returns the objective value of master problem solution
+        Returns the best incumbent objective, or None before any complete trial.
         """
+        if self.best_master_problem_extract is None:
+            return None
         if self.master_problem.model.objective_sense == ObjectiveSense.Maximize:
             return self.lower_bound
         elif self.master_problem.model.objective_sense == ObjectiveSense.Minimize:
@@ -302,38 +230,28 @@ class MagnantiWongPapadakosBendersDecomposition(ABC):
 
     def get_iteration_count(self):
         """
-        Returns the iteration count
+        Returns the number of started iterations, including an interrupted one.
         """
         return self.iteration_count
 
     def write_solution(self, destination, filename):
-        """
-        Writes a textual solution to /destination/filename(_master/_sub).txt
-        """
+        """Export the best completed trial, never a failed or partial iteration."""
+        if self.best_master_problem_extract is None:
+            raise ValueError("No Benders incumbent to export")
+        self.primal_sub_problem.setup_constraints(self.best_master_problem_extract)
+        self.primal_sub_problem.solve(False)
+        if not self.primal_sub_problem.is_optimal():
+            raise ValueError(f"Primal reconstruction failed: {self.primal_sub_problem.get_status()}")
         self.best_master_problem.write_solution(destination, filename + '_master')
         self.best_dual_sub_problem.write_solution(destination, filename + '_sub')
-        self.auxiliary_sub_problem.write_solution(destination, filename + '_aux')
-
-        self.primal_sub_problem.setup_constraints(self.best_master_problem_extract)
-        self.primal_sub_problem.solve(True)
-
+        self.best_auxiliary_sub_problem.write_solution(destination, filename + '_aux')
         self.primal_sub_problem.write_solution(destination, filename + '_primal_sub')
 
     def write_error_log(self, destination, filename):
-        """
-        Writes a textual solution to /destination/filename(_master/_sub).txt
-        """
-        error_log_destination = destination + "error_log/"
-
-        if not os.path.isdir(error_log_destination):
-            os.makedirs(error_log_destination)
-
-        self.master_problem.write_solution(error_log_destination, filename + '_master_ERRORLOG')
-        self.dual_sub_problem.write_solution(error_log_destination, filename + '_sub_ERRORLOG')
-        self.auxiliary_sub_problem.write_solution(error_log_destination, filename + '_aux_ERRORLOG')
-        # Robustness fix: before the first completed iteration there is no best
-        # master extract; the original crashed inside this error handler.
-        if self.best_master_problem_extract is not None:
-            self.primal_sub_problem.setup_constraints(self.best_master_problem_extract)
-            self.primal_sub_problem.solve(False)
-            self.primal_sub_problem.write_solution(error_log_destination, filename + '_primal_sub_ERRORLOG')
+        """Export available diagnostics without launching a second solve."""
+        directory = os.path.join(destination, "error_log", "")
+        os.makedirs(directory, exist_ok=True)
+        for label, problem in (("master", self.master_problem),
+                               ("sub", self.dual_sub_problem),
+                               ("aux", self.auxiliary_sub_problem)):
+            problem.write_solution(directory, f"{filename}_{label}_ERRORLOG")

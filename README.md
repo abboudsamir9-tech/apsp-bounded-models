@@ -1,181 +1,85 @@
-# APSP bounded models 
+# APSP bounded models • Phase 3
 
-**Rakan Al Qawasmi (20210161), Sameer Amjad Abboud (20220778)**
+[Report draft (PDF)](report.pdf) · [Report source](REPORT.md) · [Equation map](EQUATIONS.md) · [Archived outcome rows](results/reference/outcomes.csv)
 
-Project report: [REPORT.md](REPORT.md) (PDF: [report.pdf](report.pdf)).
+This individual first pass regenerates the bounded portions of Figures 7–9 in van Os et al., [Optimal Resource Allocation and Periodic Scheduling](https://doi.org/10.1109/RTAS68450.2026.00015), RTAS 2026, Section VIII. Fresh CPLEX runs are pending. The joint implementation by Rakan Al Qawasmi and Sameer Amjad Abboud builds on the Electronic Systems Group’s [APSP-toolset 1.0.2](https://github.com/TUE-EE-ES/APSP-toolset/releases/tag/1.0.2) under the [MIT license](LICENSE).
 
-Implementation of the four bounded models of van Os, Geilen, Hendriks, Basten,
-*Optimal Resource Allocation and Periodic Scheduling*, RTAS 2026
-(DOI 10.1109/RTAS68450.2026.00015), derived from the authors' APSP-toolset
-release 1.0.2 (https://github.com/TUE-EE-ES/APSP-toolset) with the corrections
-listed below. The paper is the authority; every deviation from release 1.0.2 is
-listed in this file with its reason. `EQUATIONS.md` maps every equation to file
-and line.
+**Phase 2 benchmark evidence came from one instance.** The [saved example](evidence/final_example_log.txt) records µ = 6494 on [graph__10-1000-0.10-02_0.xml](example/graph__10-1000-0.10-02_0.xml) for all four methods. The [historical test log](evidence/final_pytest_log.txt) covers the earlier implementation. Neither establishes performance on other benchmark graphs.
 
-Models:
-1. **BM** — Bounded Monolithic, eqs. (12)–(18)
-2. **BB** — Bounded Benders (Magnanti–Wong–Papadakos), eqs. (19)–(37), Algorithm 1
-3. **BQM** — Bounded Quinton Monolithic (Sec. VIII-A, model 5)
-4. **BQB** — Bounded Quinton Benders (Sec. VIII-A, model 6)
+| Model | Origin | Objective | Archived qualifying results |
+|---|---|---|---:|
+| BM · Bounded Monolithic | Proposed in §VI | Minimize period µ | 114/120 |
+| BB · Bounded Benders | Proposed in §VII | Minimize period µ | 101/120 |
+| BQM · Bounded Quinton Monolithic | Hybrid in §VIII-A | Maximize throughput τ | 99/120 |
+| BQB · Bounded Quinton Benders | Hybrid in §VIII-A | Maximize throughput τ | 65/120 |
 
-## Setup
+## Rebuild the published figures
 
-Requirements: **Python 3.10** and a licensed **IBM CPLEX Studio 22.2**
-installation.
+Run from the repository root. Use a dedicated Python 3.12 environment for analysis. The following PowerShell commands install only the plotting and test dependencies into that environment.
 
-1. Create and activate a virtual environment, then install the dependencies:
-
-   ```
-   python -m venv .venv
-   .venv\Scripts\Activate.ps1      # Windows; on Linux/macOS: source .venv/bin/activate
-   pip install -r requirements.txt
-   ```
-
-2. From CPLEX 22.1.2 on, the Python API no longer ships with CPLEX Studio. The
-   pip `cplex` package (**22.2.0.1**) installed above is the size-limited
-   Community Edition until you unlock it against your CPLEX Studio installation:
-
-   ```
-   docplex config --upgrade "<path to your CPLEX Studio 22.2>"
-   ```
-
-   (for example `"C:\Program Files\IBM\ILOG\CPLEX_Studio222"`).
-
-3. Check that the unlock worked: run the example below — its models have more
-   than 1,000 variables, so the Community Edition fails with CPLEX error 1016
-   ("promotional version"), while the full edition solves all four models and
-   prints µ = 6494.
-
-4. **Never `pip install` / `--upgrade` / reinstall `cplex` afterwards.** That
-   replaces the unlocked full edition with the Community Edition again. If it
-   happens, rerun the `docplex config --upgrade` command above.
-
-Version note: the paper used CPLEX 22.1.1 and docplex 2.29.241; this code was
-developed and tested on CPLEX 22.2 and docplex 2.32.264. Results on the example
-instance match the paper's µ; iteration counts and times differ with solver
-version (and with hash seed, see below).
-
-## How to run
-
-From the repository root, inside the venv:
-
-```
-python solve_instance.py --model all --instance example/graph__10-1000-0.10-02_0.xml --time-limit 3600
+```powershell
+py -3.12 -m venv .venv-analysis
+.\.venv-analysis\Scripts\python.exe -m pip install -r requirements-analysis.txt
+.\.venv-analysis\Scripts\python.exe -m experiments.analyze
+.\.venv-analysis\Scripts\python.exe -m experiments.plot
+.\.venv-analysis\Scripts\python.exe -m pytest -q tests/test_reference.py tests/test_termination.py tests/test_runner.py tests/test_correction4_lowest_depth.py
 ```
 
-- `--model {BM,BB,BQM,BQB,all}` (default `all`)
-- `--instance PATH` (default: the example graph; expected µ = 6494 for all four)
-- `--time-limit N` seconds per model (default 3600; must be positive — the
-  Benders models always need a time limit)
-- `--legacy` sets `paper_faithful=False`: the authors' release-1.0.2 core-point
-  logic and ε = 10⁻⁹ in Bounded Benders (corrections 3–4 stay on in both modes).
-  Default is the paper-faithful mode.
-- The Quinton models maximize τ = 1/µ; the script reports the period as
-  `1/get_objective()`.
-- **Repeatable Benders iteration counts need `PYTHONHASHSEED=0`**
-  (PowerShell: `$env:PYTHONHASHSEED='0'`). Resource sets iterate in hash order,
-  which reorders CPLEX rows and changes the solver's path run-to-run.
-  Objectives do not depend on it; the script prints a note when the seed is not
-  pinned.
+The source [results](benchmark/reference/results.csv) and [verification outcomes](benchmark/reference/verification_results.csv) come from the [pinned benchmark directory](https://github.com/TUE-EE-ES/APSP-toolset/tree/9ca72948db1526b48f63e0b614164e73d7c769f9/benchmark). The reference tests check both SHA-256 digests. The analysis joins exact Experiment identifiers, applies the original filters across the six archived model columns and displays the four bounded models. The unbounded models are available only as published context.
 
-Tests: `python -m pytest tests` from the repository root (log of the delivered
-run: `evidence/final_pytest_log.txt`; the delivered example run is
-`evidence/final_example_log.txt`).
-
-## Model-to-section map
-
-| Part | Paper | Code |
+| Plot | CSV evidence | Upstream script and interpretation |
 |---|---|---|
-| Dependencies (1), no-overlap (2), lowest-depth rule | Sec. III–V | `sdf3_python_utilities/`, `verify_instance.py` |
-| Theorem 1 bound B = \|T\|+\|R\| | Sec. V | each model's `setup_variables` (see EQUATIONS.md) |
-| Bounded Monolithic (12)–(18) | Sec. VI | `models/bounded/bounded_monolithic/` |
-| Master MP (19)–(25) | Sec. VII-B | `models/bounded/bounded_Benders/bounded_master.py` |
-| SP (26)–(31) / DSP (32)–(35) | Sec. VII-C | `bounded_primal_sub.py` / `bounded_dual_sub.py` |
-| ASP (36)–(37), core point, cut | Sec. VII-D | `bounded_auxilary_sub.py`, `bounded_magnanti_benders.py` |
-| Algorithm 1 | Sec. VII-D | `combinatorial_optimization_tools/magnanti_wong_papadakos_benders_decomposition.py` |
-| Quinton models, −B ≤ K ≤ B | Sec. VIII-A | `models/bounded/bounded_Quinton_*/` |
-| Tolerances (10⁻⁶ optimality; 10⁻⁹ subproblems) | Sec. VIII-B | model setup / engine / driver |
+| [Figure 7](figures/figure7.png) | [Counts](results/reference/figure7.csv) | `results_optimality_count.py` includes tolerance-qualified solver statuses and adjusts for violations and objective disagreements. |
+| [Figure 8](figures/figure8.png) | [Outcomes by group](results/reference/figure8.csv) | `results_accurary_issues.py` groups 20 graphs per task/resource pair. The spelling follows the artifact. |
+| [Figure 9](figures/figure9.png) | [Timing rows](results/reference/times.csv) and [percentiles](results/reference/figure9.csv) | `results_solve_time.py` uses 24 graphs with six qualifying results and matching rounded periods. A four-way filter alone yields 61. |
 
-## Changes to the models (each with its reason)
+## Phase 2 corrections
 
-| # | Change | Where | Reason |
-|---|---|---|---|
-| C1 | Core point now averages over iterations (both Benders models): v̄′₀ = ½v̄₀; v̄′ₖ = ½v̄′ₖ₋₁ + ½v̄ₖ (paper Sec. VII-D) | `bounded_magnanti_benders.py`, `bounded_quinton_magnanti_benders.py` (`_calculate_core_point_paper`) | The paper averages the current point with the previous one; the original (1.0.2) code skipped the average and just used the current point (and its µ/z component has a `0.5 +` typo). The authors' logic is preserved verbatim (`_calculate_core_point_legacy`) behind the switch. |
-| C2 | Stopping tolerance ε = 10⁻⁶ in Bounded Benders | `bounded_magnanti_benders.py:28-29` | The value the paper states (Sec. VIII-B: the 10⁻⁶ optimality tolerance "is reflected in the value of epsilon in Algorithm 1"); the original code used a stricter 10⁻⁹ (the engine default, never overridden). |
-| ε-BQB | Stopping tolerance **kept** at 10⁻⁹ in Bounded Quinton Benders (both modes) | `bounded_quinton_magnanti_benders.py` | This model works with very small numbers (its objective is τ = 1/µ ≈ 0.0001), so the paper's 10⁻⁶ would be too loose: on the example the period could be off by about 42 time units. Recorded project decision. |
-| C3 | Constraint (17)/(30) applies to **every** task; π^nd consistently over all tasks in DSP, ASP and the cut | `bounded_monolithic.py`, `bounded_primal_sub.py`, `bounded_dual_sub.py`, `bounded_auxilary_sub.py`, `bounded_magnanti_benders.py` | The original code skipped it for any task that takes zero time on SOME resource, even when the task runs on a resource where it takes longer. That allowed invalid schedules (e.g. a period of 3 for a task that takes 5). Applying it to every task is always correct and matches the paper (∀t ∈ T); the master's (25) never had the skip. Active in both modes (no effect on the benchmark, which has no zero execution times). |
-| C4 | Duplicate dependencies keep the **lowest** depth | `sdf3_data_conversion.py:20-24` | The paper (Thm 1 proof) says the lowest depth counts; the original code kept whichever duplicate came last in the file. Active in both modes. |
-| S | `paper_faithful` switch (default = the paper's behaviour); `--legacy` CLI flag restores the 1.0.2 core point and ε | both Benders drivers, `solve_instance.py` | So the authors' original results (Figure 7 was produced with the 1.0.2 behaviour) can still be reproduced in the next phase. `--legacy` reproduces the seed-0 baseline exactly (µ and iteration counts). |
-| (33) | **No code change.** | `bounded_dual_sub.py`, `bounded_auxilary_sub.py` | The paper prints a wrong sign in the dual constraint (33); the original code already had the correct one (−Σkπ^nl **+** Σkπ^nr). See "Paper typos" below. |
+- The [Benders engine](combinatorial_optimization_tools/magnanti_wong_papadakos_benders_decomposition.py) returns on convergence, including the last allowed iteration. Loop exhaustion, a deadline and a failed solve have distinct statuses. The strict gap test remains UB − LB < ε.
+- The CLI reports `iterations` as the last zero-based index. `iteration_count` counts attempts started, including a partially executed iteration. Index 29 corresponds to 30 attempts. Before the first attempt the index is null and the count is zero.
+- The unused path-decoding helper and its exports were removed. The [verifier](verify_instance.py) reads the actual solution exports and checks the reconstructed period against the reported period after rounding. The CLI preserves raw solver status and keeps failed verification visible.
+- Unused plotting settings, parser demo, obsolete dependencies and missing log references were removed. The [termination tests](tests/test_termination.py) use simulated solver responses. The licensed suite includes historical seed-specific regression expectations that may vary with solver versions.
 
-## Fixes outside the models (no model logic changed)
+## Setup for a later licensed run
 
-| # | Change | Where | Reason |
-|---|---|---|---|
-| R1 | Crash fix: `solve(time_out=None)` means "no limit" | engine, 4 guarded checks | 1.0.2 crashes with `TypeError: None - float`, then crashes again inside its own error handler. |
-| R2 | Crash fix: `write_error_log` guarded when `best_master_problem_extract is None` | engine `write_error_log` | 1.0.2's error handler crashes (`AttributeError`) when the error occurs before the first completed iteration. |
-| V1 | Verifier operator-precedence fix: `(y or z) and value==1` | `verify_instance.py`, both parse branches | In 1.0.2 the value check binds only to `z`, so an exported epsilon binary (observed `y = 4.17e-11`) is parsed as an ordering decision → false violation on a valid schedule. |
-| V2 | Verifier default fills consolidated before `verify()` | `verify_instance.py` | In 1.0.2 the order/start defaults only run if some y/z/K (or s/u) variable was exported; with none (no shared resource), verification crashes with `KeyError`. |
-| CLI | Run script `solve_instance.py` with `--model/--instance/--time-limit/--legacy` | `solve_instance.py` | Single-instance runs with machine-readable `RESULT` lines; keeps the authors' solve / write_solution / verify flow. |
-| T | Trim: plotting removed entirely (figure methods, `Show`, matplotlib/fontTools imports, the engine's abstract `build_figure`), experiment scripts and benchmark data removed (one example graph kept), unbounded Quinton baselines removed; `models/` stays a namespace package | throughout | Only what this phase needs, and no plotting dependency. No formulation change — verified by identical µ and identical seed-0 iteration counts before/after the trim. |
+Use a separate IBM CPLEX environment. Phase 2 used Python 3.10.11, CPLEX 22.2.0.1 and DOcplex 2.32.264. [Solver dependencies](requirements.txt) document those versions. Preserve any licensed installation when preparing the environment. A package reinstall can replace the licensed runtime with the size-limited edition. Section VIII-B reports CPLEX 22.1.1.
 
-Documented but **not** changed (from 1.0.2): implicit imports through
-`import *`; the Quinton master's `z ≤ 1e20 − 1e10` safety bound (replacing it
-was tested and does not fix the numerical fragility).
+The [instance manifest](experiments/instances.json) records exact IDs and SHA-256 values for 120 XML files copied from [benchmark_full/graphs](https://github.com/TUE-EE-ES/APSP-toolset/tree/9ca72948db1526b48f63e0b614164e73d7c769f9/benchmark_full/graphs). SDF3 naming is active. The pilot uses index 0 in all six groups. The shortened suite uses indices 0–5, matching the 36 files in the authors’ shortened set. The full suite uses indices 0–19. See [configuration settings](experiments/configurations.json) for the 3,600-second per-case solver budget, 1,000,000 Benders attempts and Python hash seed 0.
 
-## Paper typos found (code keeps the mathematically correct form)
+Preview the job list without starting CPLEX.
 
-- **(33) sign:** the printed µ-row of the DSP reads `− Σ (kπ^nl + kπ^nr)`
-  (one Σ, the minus covering both terms). Deriving the dual of SP (26)–(31)
-  gives −Σkπ^nl **+** Σkπ^nr (µ enters (28) and (29) with opposite senses), and
-  the printed (35) is consistent only with the + reading. The code (1.0.2 and
-  ours) implements the correct dual.
-- **(28) index:** the paper quantifies (28) with "∀m ∈ I" while the constraint
-  body uses k. The code uses k throughout.
+```powershell
+python -m experiments.run --suite full --mode legacy --plan-only
+```
 
-## Known issues and behaviour
+The following commands are for a future licensed run. Check the 1,001-variable probe first. Inspect the example and pilot results before advancing to the larger suites.
 
-- **Bounded Benders converges slowly by design.** The big-M cuts are weak; the
-  LB can stay at 0 for many iterations and the master MILP takes 95–98% of the
-  run time. The authors report 52–1421 iterations on hard 10-task instances.
-- **The Quinton models are numerically fragile** (τ ≈ 10⁻⁴ with master
-  coefficients spanning ~10⁷). Solvers can return a false "optimal" master or
-  a suboptimal µ; the paper reports this itself. CPLEX reporting BQM as
-  "integer optimal, tolerance" is normal (optimal within CPLEX's default gap).
-- **Hash seed:** Benders iteration counts vary run-to-run unless
-  `PYTHONHASHSEED=0` (set iteration order → CPLEX row order → solver path).
-  With seed 0 on the example: default mode BB 29 / BQB 55 iterations; `--legacy`
-  BB 55 / BQB 92 (identical to the authors' 1.0.2 under the same seed). The
-  default-vs-legacy difference is an observation on this one instance with
-  seed 0, not a general convergence result.
-- **MIP-gap note:** the paper's 10⁻⁶ "through solver settings" is implemented
-  (as in 1.0.2) as the LP simplex optimality tolerance; the CPLEX MIP gap stays
-  at its default 10⁻⁴. The paper does not name the parameter. Documented only.
-- **Strict-< note:** the engine stops when UB − LB **<** ε (strict), the paper
-  writes ≤. Practically irrelevant; documented only.
-- **Bound after a timeout:** after a timeout, the Benders lower bound comes from
-  the master's best solution so far, not a proven bound (inherited from 1.0.2;
-  documented only).
-- **Finding B1 — Bounded Benders master can be infeasible on tiny instances.**
-  The authors chose the **minimum** M the paper allows ("at least
-  max e·\|T\|·B"). In the master's predefined cuts (22)–(25) the pair cut at
-  k = B leaves only M − e − B·µ̂ of big-M slack, and when execution times are
-  near-uniform this slack can be smaller than a dependency-forced w-spread,
-  making the master integer infeasible (observed on the hand-made paper
-  Example 1: slack 3 vs. forced spread 6; conflict-refiner proof in
-  `tests/test_ground_truth.py`). **This cannot occur on the authors' 120
-  benchmark graphs:** there, M − B·µ̂ is 11 928 / 38 250 / 101 898
-  (min/median/max) while the largest depth-0 dependency-chain spread is
-  3 162 / 6 550 / 12 357, and no instance comes within a margin of 3 237 of
-  the condition. Property of the instances, computed without solving.
-- **Finding B2 — Bounded Benders can abort on a subproblem-infeasible master
-  proposal.** The master (22)–(25) has no bound on w analogous to (18)/(31),
-  so it may propose an ordering ȳ (e.g. y at k = B) that no schedule with
-  s ≤ Bµ can realize; Algorithm 1 has no feasibility cuts, so the run aborts
-  with "dual sub problem unbounded" and reports the incumbent (observed µ = 35
-  vs. optimum 32 on a hand-made tiny instance; release 1.0.2 behaves
-  identically). Observed on hand-made tiny instances only; never observed on
-  the benchmark. Both findings are pinned by tests in
-  `tests/test_ground_truth.py` and were left unfixed deliberately: the code
-  matches the paper, and changing M or adding w-bounds/feasibility cuts would
-  change the model beyond what the paper calls for.
+```powershell
+python -m experiments.preflight --check-license --output results/license.json
+python -m experiments.run --suite example --mode both --resume
+python -m experiments.run --suite pilot --mode both --resume
+python -m experiments.run --suite shortened --mode legacy --resume
+python -m experiments.run --suite full --mode legacy --resume
+python -m experiments.analyze --fresh results/benchmark/results.csv
+```
+
+The runner starts a separate Python process per graph, model and mode. Reuse the same output directory to resume. The default output directory is `results/benchmark/`. The attempt folders retain logs and JSON evidence. `results.csv` records attempted cases, `coverage.csv` includes missing jobs for each requested panel (filter by panel before totaling) and `comparison.csv` pairs attempted rows with published outcomes. Check raw solver status, timeout, verification and objective agreement before counting a row. A time-limited incumbent alone cannot establish optimality. Benders bounds and gaps use the raw objective units. Quinton comparisons use µ = 1/τ only for positive throughput. Archived objectives already use µ.
+
+To run one example directly in a licensed environment, set the hash seed before launching Python.
+
+```powershell
+$env:PYTHONHASHSEED='0'
+python solve_instance.py --model all --instance example/graph__10-1000-0.10-02_0.xml --time-limit 3600
+python -m pytest tests
+```
+
+## Configuration differences
+
+The upstream reference is release 1.0.2 at `9ca72948db1526b48f63e0b614164e73d7c769f9`. The local Phase 2 base is `08b193174ae3f9efb6e7d13037e778f1ffc81668`.
+
+- Local `--mode legacy` passes `--legacy` to the CLI. It restores the upstream Benders core point and BB ε = 10⁻⁹. BM and BQM use the same formulation in both modes.
+- Local `--mode default` uses `paper_faithful=True`, averaging Benders core points and setting BB ε = 10⁻⁶. BQB keeps ε = 10⁻⁹ in throughput units in both modes. Both local modes enforce duration constraints for every task, keep the lowest duplicate dependency depth and include the verification corrections.
+- The models set MIP emphasis 2 and numerical emphasis 1. The monolithic 10⁻⁶ simplex optimality tolerance is distinct from the relative MIP gap. Capture the effective environment, thread setting and CPLEX seed with the preflight. Automatic threads can use different CPU resources across machines.
+- Tiny synthetic cases in [the ground-truth tests](tests/test_ground_truth.py) illustrate limitations of the original big-M choice and missing feasibility cuts. The formulations retain those choices. The [equation map](EQUATIONS.md) documents the sign convention in the dual.
+
+The solver-free pass covers the archived data, runner mechanics and simulated termination paths. The licensed example, full model regressions and fresh benchmark comparisons remain pending.

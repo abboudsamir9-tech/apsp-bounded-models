@@ -1,13 +1,13 @@
 """Stage 3 paper_faithful switch: --legacy reproduces the authors' behaviour.
 
 Runs solve_instance.py in a subprocess with PYTHONHASHSEED=0 in both modes and
-checks mu, verification and the Benders iteration counts against the recorded
+checks mu, verification and the Benders zero-based final iteration indices against the recorded
 seed-0 references for THIS machine (CPLEX 22.2, PYTHONHASHSEED=0):
 
-  --legacy  : BB 55, BQB 92  (= authors' original, logs/baseline_seed0_log.txt)
-  default   : BB 29, BQB 55  (= corrected,          logs/stage2_final_log.txt)
+  --legacy  : BB 55, BQB 92  (legacy regression expectations, original log unavailable)
+  default   : BB 29, BQB 55  (see evidence/final_example_log.txt)
 
-The counts are an observation on this one instance and machine, not a general
+The indices are an observation on this one instance and machine, not a general
 claim about convergence. Objectives (mu = 6494) are seed-independent.
 """
 import os
@@ -51,15 +51,15 @@ def test_default_mode_counts():
     results = run_solver([])
     check_common(results)
     assert int(results["BB"]["its"]) == 29, \
-        f"default BB iterations {results['BB']['its']} != 29 (seed-0 reference)"
+        f"default BB final index {results['BB']['its']} != 29 (seed-0 reference)"
     assert int(results["BQB"]["its"]) == 55, \
-        f"default BQB iterations {results['BQB']['its']} != 55 (seed-0 reference)"
+        f"default BQB final index {results['BQB']['its']} != 55 (seed-0 reference)"
 
 
 def test_legacy_mode_reproduces_seed0_baseline():
     results = run_solver(["--legacy"])
     check_common(results)
     assert int(results["BB"]["its"]) == 55, \
-        f"--legacy BB iterations {results['BB']['its']} != 55 (authors' seed-0 baseline)"
+        f"--legacy BB final index {results['BB']['its']} != 55 (authors' seed-0 baseline)"
     assert int(results["BQB"]["its"]) == 92, \
-        f"--legacy BQB iterations {results['BQB']['its']} != 92 (authors' seed-0 baseline)"
+        f"--legacy BQB final index {results['BQB']['its']} != 92 (authors' seed-0 baseline)"

@@ -1,17 +1,17 @@
 import json
 from abc import ABC, abstractmethod
 from enum import Enum
-from docplex.mp.model import *
-from .model_data import *
 from dataclasses import dataclass
-import docplex.mp.conflict_refiner as cr
+
+from docplex.mp.model import Model
+from docplex.util.status import JobSolveStatus
+
+from .model_data import ModelData
 
 
-@dataclass
-class Transfer:
-    endNode: int
-    startingTime: int
-    deadlineTime: int
+def hit_time_limit(status):
+    return "time limit" in (status or "").lower() or "timelimit" in (status or "").lower()
+
 
 class ProblemType(Enum):
     OPTIMIZATION_PROBLEM = 1
@@ -38,7 +38,6 @@ class OptimizationModel(ABC):
         # Two-phase build: first declare variables, then add constraints.
         self.setup_variables()
         self.setup_constraints(data)
-        pass
 
     @abstractmethod
     def setup_variables(self):
@@ -70,79 +69,41 @@ class CplexModel(OptimizationModel, ABC):
 
         # Backing docplex model instance.
         self.model = Model(model_name)
-        # Time limit used for conflict refiner fallback when solve fails.
-        self.conflict_ref_time_limit = 180
 
-    def solve(self, print_output, time_limit = 1e+75):
-        # Primary solve call.
+    def solve(self, print_output, time_limit=1e+75):
         self.model.set_time_limit(time_limit)
+        self.res = None
         self.res = self.model.solve(log_output=print_output)
-
         if print_output:
             self.model.print_information()
-            print(str(self.model.solve_details))
+            print(self.model.solve_details)
             print(self.res)
+            if self.res is not None:
+                self.additional_output_information()
 
-            try:
-                self._OptimizationModel__additional_output_information()
-            except:
-                pass
-        if self.res is None:
-            # If no solution is found, run conflict refiner to explain infeasibility.
-            self.model.set_time_limit(self.conflict_ref_time_limit)
-            cref = cr.ConflictRefiner()
-            print('Conflict refining')
-            self.crefres = cref.refine_conflict(self.model, display=print_output)  # display flag is to show the conflicts
-            self.model.set_time_limit(time_limit)
-
-            if print_output:
-                self.crefres.display()
-        pass
+    def is_optimal(self):
+        return (self.res is not None and
+                self.res.solve_status == JobSolveStatus.OPTIMAL_SOLUTION)
 
     def get_objective(self):
-        if hasattr(self.res, 'objective_value'):
-            if self.res.objective_value is not None:
-                return self.res.objective_value
-            else:
-                return ''
-        else:
-            return ''
+        return self.res.objective_value if self.res is not None else None
 
     def get_status(self):
-        if hasattr(self.res, 'solve_status'):
-            if self.res.solve_status is not None:
-                return self.res.solve_details.status
-            else:
-                return ''
-        else:
-            return self.model.solve_details.status
+        return self.model.solve_details.status
 
     def get_solve_time(self):
-        if hasattr(self.res, 'solve_details'):
-            if self.res.solve_details is not None:
-                return self.res.solve_details.time
-            else:
-                return ''
-        else:
-            return ''
+        return self.model.solve_details.time
 
     def write_solution(self, destination, filename):
-        # Write plain text solution for quick inspection.
-        f = open(destination + filename + ".txt", "w")
-        f.write(str(self.res))
-        f.close()
-
-        # Always export LP model for reproducibility/debugging.
+        # A saved Benders incumbent shares the evolving master model. Export
+        # the saved solution object, not the most recent master assignment.
+        with open(destination + filename + ".txt", "w", encoding="utf-8") as output:
+            output.write(str(self.res))
         self.model.export_as_lp(destination + filename + ".lp")
-
-        if self.model.solution is not None:
-            # Export JSON and pretty-print for readability.
-            self.model.solution.export(destination + filename + ".json")
-
-            # Load the one-line JSON solution
-            with open(destination + filename + ".json", 'r') as infile:
+        if self.res is not None:
+            path = destination + filename + ".json"
+            self.res.export(path)
+            with open(path, encoding="utf-8") as infile:
                 result = json.load(infile)
-
-            # Write it back with indentation
-            with open(destination + filename + ".json", 'w') as outfile:
+            with open(path, "w", encoding="utf-8") as outfile:
                 json.dump(result, outfile, indent=4)

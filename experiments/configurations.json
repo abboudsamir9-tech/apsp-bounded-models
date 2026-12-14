@@ -1,0 +1,16 @@
+{
+  "time_limit_seconds": 3600,
+  "iteration_limit": 1000000,
+  "wall_clock_grace_seconds": 120,
+  "python_hash_seed": "0",
+  "configurations": [
+    {"config": "BM", "model": "BM", "mode": "paper_faithful", "legacy_switch_changes_model": false},
+    {"config": "BB", "model": "BB", "mode": "paper_faithful", "legacy_switch_changes_model": true},
+    {"config": "BQM", "model": "BQM", "mode": "paper_faithful", "legacy_switch_changes_model": false},
+    {"config": "BQB", "model": "BQB", "mode": "paper_faithful", "legacy_switch_changes_model": true},
+    {"config": "BM_legacy", "model": "BM", "mode": "legacy", "legacy_switch_changes_model": false},
+    {"config": "BB_legacy", "model": "BB", "mode": "legacy", "legacy_switch_changes_model": true},
+    {"config": "BQM_legacy", "model": "BQM", "mode": "legacy", "legacy_switch_changes_model": false},
+    {"config": "BQB_legacy", "model": "BQB", "mode": "legacy", "legacy_switch_changes_model": true}
+  ]
+}

@@ -74,11 +74,13 @@ class BoundedQuintonMonolithic(CplexModel):
 
         pass
 
-    def _OptimizationModel__additional_output_information(self):
+    def additional_output_information(self):
         """
         Prints additional solution information
         """
 
+        if self.decision_vars.tau.solution_value == 0:
+            return
         # Convert linearized start times back to regular start times
         for task, start_time in self.decision_vars.u.items():
             print(f"Task: {task}, Start Time: {start_time.solution_value * (1 / self.decision_vars.tau.solution_value)}")

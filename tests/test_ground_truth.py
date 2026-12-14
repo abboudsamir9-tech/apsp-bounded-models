@@ -97,12 +97,6 @@ INSTANCES = {
 # solved in the fixture.
 BB_KNOWN_LIMITATIONS = {"example1", "example1_scaled"}
 MODELS = ["BM", "BB", "BQM", "BQB"]
-IDENTIFIERS = {
-    "BM": "Bounded_Monolithic",
-    "BB": "Bounded_Benders",
-    "BQM": "Bounded_Quinton_Monolithic",
-    "BQB": "Bounded_Quinton_Benders",
-}
 TIME_LIMIT = 600
 
 

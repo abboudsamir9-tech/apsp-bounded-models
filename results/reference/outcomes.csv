@@ -1,0 +1,481 @@
+instance,group,model,solver_status,verification,objective,rounded_objective,seconds,outcome
+graph__10-1000-0.10-02_0,10-02,BM,integer optimal solution,verification successful | matching objectives,6494.0,6494,0.1880000000819564,optimal
+graph__10-1000-0.10-02_0,10-02,BB,optimal solution,verification successful | matching objectives,6493.999999999997,6494,17.3924458026886,optimal
+graph__10-1000-0.10-02_0,10-02,BQM,"integer optimal, tolerance",verification successful | matching objectives,6494.0,6494,0.17100000008940697,optimal
+graph__10-1000-0.10-02_0,10-02,BQB,optimal solution,verification successful | matching objectives,6494.000000000002,6494,7.012789249420166,optimal
+graph__10-1000-0.10-02_1,10-02,BM,integer optimal solution,verification successful | matching objectives,4316.999999999998,4317,7.125,optimal
+graph__10-1000-0.10-02_1,10-02,BB,optimal solution,verification successful | matching objectives,4317.0,4317,596.4673399925232,optimal
+graph__10-1000-0.10-02_1,10-02,BQM,"integer optimal, tolerance",verification successful | matching objectives,4317.0,4317,0.7809999999590218,optimal
+graph__10-1000-0.10-02_1,10-02,BQB,optimal solution,verification successful | matching objectives,4316.999999999993,4317,1380.256784915924,optimal
+graph__10-1000-0.10-02_10,10-02,BM,integer optimal solution,verification successful | matching objectives,4871.0,4871,12.359999999869615,optimal
+graph__10-1000-0.10-02_10,10-02,BB,optimal solution,verification successful | matching objectives,4871.000000000001,4871,692.1729805469513,optimal
+graph__10-1000-0.10-02_10,10-02,BQM,"integer optimal, tolerance",verification successful | matching objectives,4870.999999999997,4871,2.5779999997466803,optimal
+graph__10-1000-0.10-02_10,10-02,BQB,optimal solution,verification successful | matching objectives,4871.0,4871,2478.3208367824554,optimal
+graph__10-1000-0.10-02_11,10-02,BM,integer optimal solution,verification successful | matching objectives,6294.0,6294,0.125,optimal
+graph__10-1000-0.10-02_11,10-02,BB,optimal solution,verification successful | matching objectives,6294.000000000007,6294,2.368112087249756,optimal
+graph__10-1000-0.10-02_11,10-02,BQM,integer optimal solution,verification successful | matching objectives,6294.000000000004,6294,0.125,optimal
+graph__10-1000-0.10-02_11,10-02,BQB,optimal solution,verification successful | matching objectives,6293.999999999999,6294,0.21943163871765137,optimal
+graph__10-1000-0.10-02_12,10-02,BM,integer optimal solution,verification successful | matching objectives,6463.0,6463,0.10900000017136335,optimal
+graph__10-1000-0.10-02_12,10-02,BB,optimal solution,verification successful | matching objectives,6462.999999999996,6463,17.01688289642334,optimal
+graph__10-1000-0.10-02_12,10-02,BQM,"integer optimal, tolerance",verification successful | matching objectives,6462.999999999998,6463,0.20299999974668026,optimal
+graph__10-1000-0.10-02_12,10-02,BQB,optimal solution,verification successful | matching objectives,6463.0,6463,22.394582986831665,optimal
+graph__10-1000-0.10-02_13,10-02,BM,integer optimal solution,verification successful | matching objectives,5268.0,5268,0.9849999998696148,optimal
+graph__10-1000-0.10-02_13,10-02,BB,optimal solution,verification successful | matching objectives,5267.999999999997,5268,137.53161883354187,optimal
+graph__10-1000-0.10-02_13,10-02,BQM,"integer optimal, tolerance",verification successful | matching objectives,5267.999999999998,5268,0.1880000000819564,optimal
+graph__10-1000-0.10-02_13,10-02,BQB,optimal solution,verification successful | matching objectives,5268.0,5268,241.84197998046875,optimal
+graph__10-1000-0.10-02_14,10-02,BM,integer optimal solution,verification successful | matching objectives,5518.0,5518,0.17199999978765845,optimal
+graph__10-1000-0.10-02_14,10-02,BB,optimal solution,verification successful | matching objectives,5517.999999999997,5518,22.635268926620483,optimal
+graph__10-1000-0.10-02_14,10-02,BQM,integer optimal solution,verification successful | matching objectives,5518.000000000079,5518,0.17200000025331974,optimal
+graph__10-1000-0.10-02_14,10-02,BQB,optimal solution,verification successful | matching objectives,5518.000000000002,5518,2.2761635780334473,optimal
+graph__10-1000-0.10-02_15,10-02,BM,integer optimal solution,verification successful | matching objectives,4771.0,4771,4.811999999918044,optimal
+graph__10-1000-0.10-02_15,10-02,BB,optimal solution,verification successful | matching objectives,4771.0,4771,388.9990973472595,optimal
+graph__10-1000-0.10-02_15,10-02,BQM,"integer optimal, tolerance",verification successful | matching objectives,4770.999999999999,4771,1.25,optimal
+graph__10-1000-0.10-02_15,10-02,BQB,optimal solution,verification successful | matching objectives,4771.0,4771,1305.9788868427277,optimal
+graph__10-1000-0.10-02_16,10-02,BM,integer optimal solution,verification successful | matching objectives,5217.0,5217,1.0469999997876585,optimal
+graph__10-1000-0.10-02_16,10-02,BB,optimal solution,verification successful | matching objectives,5217.0,5217,132.35726356506348,optimal
+graph__10-1000-0.10-02_16,10-02,BQM,"integer optimal, tolerance",verification successful | matching objectives,5217.000000000001,5217,0.29700000025331974,optimal
+graph__10-1000-0.10-02_16,10-02,BQB,optimal solution,verification successful | matching objectives,5216.999999999999,5217,132.849782705307,optimal
+graph__10-1000-0.10-02_17,10-02,BM,integer optimal solution,verification successful | matching objectives,4815.0,4815,1.2659999998286366,optimal
+graph__10-1000-0.10-02_17,10-02,BB,optimal solution,verification successful | matching objectives,4815.0,4815,82.28871178627014,optimal
+graph__10-1000-0.10-02_17,10-02,BQM,"integer optimal, tolerance",verification successful | matching objectives,4815.000000000001,4815,0.23499999986961484,optimal
+graph__10-1000-0.10-02_17,10-02,BQB,optimal solution,verification successful | matching objectives,4815.000000000001,4815,169.67369771003723,optimal
+graph__10-1000-0.10-02_18,10-02,BM,integer optimal solution,verification successful | matching objectives,4574.0,4574,0.6559999999590218,optimal
+graph__10-1000-0.10-02_18,10-02,BB,optimal solution,verification successful | matching objectives,4574.0,4574,135.16489386558533,optimal
+graph__10-1000-0.10-02_18,10-02,BQM,integer optimal solution,verification successful | matching objectives,4574.0,4574,0.23400000017136335,optimal
+graph__10-1000-0.10-02_18,10-02,BQB,optimal solution,verification successful | matching objectives,4574.0,4574,150.4999611377716,optimal
+graph__10-1000-0.10-02_19,10-02,BM,integer optimal solution,verification successful | matching objectives,5060.0,5060,0.14000000013038516,optimal
+graph__10-1000-0.10-02_19,10-02,BB,optimal solution,verification successful | matching objectives,5060.0,5060,0.49172353744506836,optimal
+graph__10-1000-0.10-02_19,10-02,BQM,integer optimal solution,verification successful | matching objectives,5060.0,5060,0.21799999987706542,optimal
+graph__10-1000-0.10-02_19,10-02,BQB,optimal solution,verification successful | matching objectives,5060.0,5060,5.852078199386597,optimal
+graph__10-1000-0.10-02_2,10-02,BM,integer optimal solution,verification successful | matching objectives,5233.0,5233,0.20299999974668026,optimal
+graph__10-1000-0.10-02_2,10-02,BB,optimal solution,verification successful | matching objectives,5232.999999999999,5233,27.38513946533203,optimal
+graph__10-1000-0.10-02_2,10-02,BQM,integer optimal solution,verification successful | matching objectives,5232.999999999999,5233,0.2190000000409782,optimal
+graph__10-1000-0.10-02_2,10-02,BQB,optimal solution,verification successful | matching objectives,5232.999999999999,5233,18.635975122451782,optimal
+graph__10-1000-0.10-02_3,10-02,BM,integer optimal solution,verification successful | matching objectives,5728.99999999999,5729,0.26500000013038516,optimal
+graph__10-1000-0.10-02_3,10-02,BB,optimal solution,verification successful | matching objectives,5729.0,5729,8.50790786743164,optimal
+graph__10-1000-0.10-02_3,10-02,BQM,"integer optimal, tolerance",verification successful | matching objectives,5729.000000000001,5729,0.32800000021234155,optimal
+graph__10-1000-0.10-02_3,10-02,BQB,optimal solution,verification successful | matching objectives,5729.0,5729,25.589202880859375,optimal
+graph__10-1000-0.10-02_4,10-02,BM,integer optimal solution,verification successful | matching objectives,7140.999999999991,7141,0.125,optimal
+graph__10-1000-0.10-02_4,10-02,BB,optimal solution,verification successful | matching objectives,7140.999999999996,7141,0.6290178298950195,optimal
+graph__10-1000-0.10-02_4,10-02,BQM,integer optimal solution,verification successful | matching objectives,7140.999999999999,7141,0.06199999991804361,optimal
+graph__10-1000-0.10-02_4,10-02,BQB,optimal solution,verification successful | matching objectives,7141.000000000001,7141,0.3069319725036621,optimal
+graph__10-1000-0.10-02_5,10-02,BM,integer optimal solution,verification successful | matching objectives,8097.0,8097,0.125,optimal
+graph__10-1000-0.10-02_5,10-02,BB,optimal solution,verification successful | matching objectives,8097.0,8097,3.69759202003479,optimal
+graph__10-1000-0.10-02_5,10-02,BQM,"integer optimal, tolerance",verification successful | matching objectives,8097.0,8097,0.8280000002123415,optimal
+graph__10-1000-0.10-02_5,10-02,BQB,optimal solution,verification successful | matching objectives,8096.999999999996,8097,0.9127016067504883,optimal
+graph__10-1000-0.10-02_6,10-02,BM,integer optimal solution,verification successful | matching objectives,4485.999999999998,4486,6.859999999869615,optimal
+graph__10-1000-0.10-02_6,10-02,BB,optimal solution,verification successful | matching objectives,4486.0,4486,96.53325390815735,optimal
+graph__10-1000-0.10-02_6,10-02,BQM,"integer optimal, tolerance",verification successful | matching objectives,4485.999999999987,4486,2.530999999959022,optimal
+graph__10-1000-0.10-02_6,10-02,BQB,optimal solution,verification successful | matching objectives,4485.999999999996,4486,298.3135817050934,optimal
+graph__10-1000-0.10-02_7,10-02,BM,integer optimal solution,verification successful | matching objectives,4348.0,4348,0.1880000000819564,optimal
+graph__10-1000-0.10-02_7,10-02,BB,optimal solution,verification successful | matching objectives,4348.0,4348,32.149611473083496,optimal
+graph__10-1000-0.10-02_7,10-02,BQM,integer optimal solution,verification successful | matching objectives,4348.000000000001,4348,0.17199999978765845,optimal
+graph__10-1000-0.10-02_7,10-02,BQB,optimal solution,verification successful | matching objectives,4348.0,4348,29.891592025756836,optimal
+graph__10-1000-0.10-02_8,10-02,BM,integer optimal solution,verification successful | matching objectives,4270.0,4270,47.04600000008941,optimal
+graph__10-1000-0.10-02_8,10-02,BB,optimal solution,verification successful | matching objectives,4270.0,4270,2894.1100783348083,optimal
+graph__10-1000-0.10-02_8,10-02,BQM,"integer optimal, tolerance",verification successful | matching objectives,4269.999999999997,4270,2.3590000001713634,optimal
+graph__10-1000-0.10-02_8,10-02,BQB,time limit exceeded,verification successful | matching objectives,4269.999999999999,4270,3600.0304379463196,timeout
+graph__10-1000-0.10-02_9,10-02,BM,integer optimal solution,verification successful | matching objectives,4287.0,4287,9.25,optimal
+graph__10-1000-0.10-02_9,10-02,BB,optimal solution,verification successful | matching objectives,4287.0,4287,2814.02609705925,optimal
+graph__10-1000-0.10-02_9,10-02,BQM,"integer optimal, tolerance",verification successful | matching objectives,4287.000000000005,4287,2.094000000040978,optimal
+graph__10-1000-0.10-02_9,10-02,BQB,time limit exceeded,verification successful | matching objectives,4286.999999999998,4287,3600.750858783722,timeout
+graph__10-1000-0.10-03_0,10-03,BM,integer optimal solution,verification successful | matching objectives,4465.0,4465,0.26500000013038516,optimal
+graph__10-1000-0.10-03_0,10-03,BB,optimal solution,verification successful | matching objectives,4465.000000000003,4465,28.605894804000854,optimal
+graph__10-1000-0.10-03_0,10-03,BQM,integer optimal solution,verification successful | matching objectives,4465.0,4465,0.25,optimal
+graph__10-1000-0.10-03_0,10-03,BQB,optimal solution,verification successful | matching objectives,4465.0,4465,64.25805950164795,optimal
+graph__10-1000-0.10-03_1,10-03,BM,integer optimal solution,verification successful | matching objectives,3923.0,3923,0.17199999978765845,optimal
+graph__10-1000-0.10-03_1,10-03,BB,optimal solution,verification successful | matching objectives,3923.000000000004,3923,5.659256458282471,optimal
+graph__10-1000-0.10-03_1,10-03,BQM,integer optimal solution,verification successful | matching objectives,3923.0000000000005,3923,0.1869999999180436,optimal
+graph__10-1000-0.10-03_1,10-03,BQB,optimal solution,verification successful | matching objectives,3922.999999999999,3923,1.4039390087127686,optimal
+graph__10-1000-0.10-03_10,10-03,BM,integer optimal solution,verification successful | matching objectives,3073.0,3073,4.25,optimal
+graph__10-1000-0.10-03_10,10-03,BB,optimal solution,verification successful | matching objectives,3073.0,3073,913.2143168449402,optimal
+graph__10-1000-0.10-03_10,10-03,BQM,"integer optimal, tolerance",verification successful | matching objectives,3072.9969935751856,3073,3.671000000089407,optimal
+graph__10-1000-0.10-03_10,10-03,BQB,optimal solution,verification successful | matching objectives,3072.9999999999995,3073,1242.8217651844025,optimal
+graph__10-1000-0.10-03_11,10-03,BM,integer optimal solution,verification successful | matching objectives,2719.0,2719,2.344000000040978,optimal
+graph__10-1000-0.10-03_11,10-03,BB,optimal solution,verification successful | matching objectives,2718.9999999999986,2719,597.7990715503693,optimal
+graph__10-1000-0.10-03_11,10-03,BQM,"integer optimal, tolerance",No-overlap constraint violation between a9 (1556-1976) and a2 (1975-3233) | matching objectives,2717.957816377171,2718,0.4690000000409782,violation
+graph__10-1000-0.10-03_11,10-03,BQB,optimal solution,verification successful | matching objectives,2719.0,2719,1713.906935453415,optimal
+graph__10-1000-0.10-03_12,10-03,BM,integer optimal solution,verification successful | matching objectives,4626.0,4626,0.1880000000819564,optimal
+graph__10-1000-0.10-03_12,10-03,BB,optimal solution,verification successful | matching objectives,4626.000000000003,4626,21.257383584976196,optimal
+graph__10-1000-0.10-03_12,10-03,BQM,integer optimal solution,verification successful | matching objectives,4626.000000000001,4626,0.23400000017136335,optimal
+graph__10-1000-0.10-03_12,10-03,BQB,optimal solution,verification successful | matching objectives,4646.000000000001,4646,123.56428050994873,deviation
+graph__10-1000-0.10-03_13,10-03,BM,integer optimal solution,verification successful | matching objectives,4905.999999999999,4906,0.26500000013038516,optimal
+graph__10-1000-0.10-03_13,10-03,BB,optimal solution,verification successful | matching objectives,4906.000000000004,4906,7.685348749160767,optimal
+graph__10-1000-0.10-03_13,10-03,BQM,integer optimal solution,verification successful | matching objectives,4906.0,4906,0.07800000021234155,optimal
+graph__10-1000-0.10-03_13,10-03,BQB,optimal solution,verification successful | matching objectives,4905.999999999999,4906,2.249401807785034,optimal
+graph__10-1000-0.10-03_14,10-03,BM,integer optimal solution,verification successful | matching objectives,4307.0,4307,0.10900000017136335,optimal
+graph__10-1000-0.10-03_14,10-03,BB,optimal solution,verification successful | matching objectives,4307.000000000003,4307,0.6294844150543213,optimal
+graph__10-1000-0.10-03_14,10-03,BQM,integer optimal solution,verification successful | matching objectives,4306.999999999999,4307,0.0940000000409782,optimal
+graph__10-1000-0.10-03_14,10-03,BQB,optimal solution,verification successful | matching objectives,4307.0,4307,0.8590033054351807,optimal
+graph__10-1000-0.10-03_15,10-03,BM,integer optimal solution,verification successful | matching objectives,3282.0,3282,0.3440000000409782,optimal
+graph__10-1000-0.10-03_15,10-03,BB,optimal solution,verification successful | matching objectives,3282.0000000000023,3282,137.15600872039795,optimal
+graph__10-1000-0.10-03_15,10-03,BQM,integer optimal solution,verification successful | matching objectives,3282.0,3282,0.32799999974668026,optimal
+graph__10-1000-0.10-03_15,10-03,BQB,optimal solution,verification successful | matching objectives,3282.0,3282,241.88569450378418,optimal
+graph__10-1000-0.10-03_16,10-03,BM,integer optimal solution,verification successful | matching objectives,3434.0,3434,0.17200000025331974,optimal
+graph__10-1000-0.10-03_16,10-03,BB,optimal solution,verification successful | matching objectives,3434.0000000000023,3434,8.234310865402222,optimal
+graph__10-1000-0.10-03_16,10-03,BQM,integer optimal solution,verification successful | matching objectives,3434.0,3434,0.11000000033527613,optimal
+graph__10-1000-0.10-03_16,10-03,BQB,optimal solution,verification successful | matching objectives,3433.999999999999,3434,75.06294536590576,optimal
+graph__10-1000-0.10-03_17,10-03,BM,integer optimal solution,verification successful | matching objectives,3040.0,3040,1.5320000001229346,optimal
+graph__10-1000-0.10-03_17,10-03,BB,optimal solution,verification successful | matching objectives,3040.0,3040,82.47321105003357,optimal
+graph__10-1000-0.10-03_17,10-03,BQM,integer optimal solution,verification successful | matching objectives,3040.0,3040,0.2809999999590218,optimal
+graph__10-1000-0.10-03_17,10-03,BQB,optimal solution,verification successful | matching objectives,3040.0000000000005,3040,2778.8904950618744,optimal
+graph__10-1000-0.10-03_18,10-03,BM,integer optimal solution,verification successful | matching objectives,4654.0,4654,0.25,optimal
+graph__10-1000-0.10-03_18,10-03,BB,optimal solution,verification successful | matching objectives,4654.000000000004,4654,9.544558048248291,optimal
+graph__10-1000-0.10-03_18,10-03,BQM,"integer optimal, tolerance",verification successful | matching objectives,4654.0,4654,0.2190000000409782,optimal
+graph__10-1000-0.10-03_18,10-03,BQB,optimal solution,verification successful | matching objectives,4654.0,4654,23.728490352630615,optimal
+graph__10-1000-0.10-03_19,10-03,BM,time limit exceeded,verification successful | matching objectives,2908.9999999999986,2909,3601.9529999997467,timeout
+graph__10-1000-0.10-03_19,10-03,BB,optimal solution,verification successful | matching objectives,2909.0,2909,280.0121958255768,optimal
+graph__10-1000-0.10-03_19,10-03,BQM,time limit exceeded,verification successful | matching objectives,2908.9917347680807,2909,3600.063000000082,timeout
+graph__10-1000-0.10-03_19,10-03,BQB,time limit exceeded,verification successful | matching objectives,2908.9999999999995,2909,3600.035249233246,timeout
+graph__10-1000-0.10-03_2,10-03,BM,integer optimal solution,verification successful | matching objectives,3869.0,3869,0.8590000001713634,optimal
+graph__10-1000-0.10-03_2,10-03,BB,optimal solution,verification successful | matching objectives,3869.000000000003,3869,22.139075994491577,optimal
+graph__10-1000-0.10-03_2,10-03,BQM,integer optimal solution,verification successful | matching objectives,3868.999999999987,3869,0.32899999991059303,optimal
+graph__10-1000-0.10-03_2,10-03,BQB,optimal solution,verification successful | matching objectives,3883.0000000000005,3883,15.809961557388306,deviation
+graph__10-1000-0.10-03_3,10-03,BM,integer optimal solution,verification successful | matching objectives,3076.000000000002,3076,1.3590000001713634,optimal
+graph__10-1000-0.10-03_3,10-03,BB,optimal solution,verification successful | matching objectives,3076.000000000002,3076,134.79561591148376,optimal
+graph__10-1000-0.10-03_3,10-03,BQM,"integer optimal, tolerance",verification successful | matching objectives,3075.9999999999973,3076,0.5150000001303852,optimal
+graph__10-1000-0.10-03_3,10-03,BQB,optimal solution,verification successful | matching objectives,3076.0000000000005,3076,244.7484745979309,optimal
+graph__10-1000-0.10-03_4,10-03,BM,integer optimal solution,verification successful | matching objectives,3212.0,3212,1.375,optimal
+graph__10-1000-0.10-03_4,10-03,BB,optimal solution,verification successful | matching objectives,3212.0,3212,95.98991703987122,optimal
+graph__10-1000-0.10-03_4,10-03,BQM,"integer optimal, tolerance",verification successful | matching objectives,3212.0000000000005,3212,0.23399999970570207,optimal
+graph__10-1000-0.10-03_4,10-03,BQB,optimal solution,verification successful | matching objectives,3212.0,3212,153.3262209892273,optimal
+graph__10-1000-0.10-03_5,10-03,BM,integer optimal solution,verification successful | matching objectives,5153.0,5153,0.23399999970570207,optimal
+graph__10-1000-0.10-03_5,10-03,BB,optimal solution,verification successful | matching objectives,5153.000000000004,5153,17.971026182174683,optimal
+graph__10-1000-0.10-03_5,10-03,BQM,integer optimal solution,verification successful | matching objectives,5152.999999999999,5153,0.2190000000409782,optimal
+graph__10-1000-0.10-03_5,10-03,BQB,optimal solution,verification successful | matching objectives,5169.999999999999,5170,25.069734811782837,deviation
+graph__10-1000-0.10-03_6,10-03,BM,integer optimal solution,verification successful | matching objectives,3069.0,3069,1.6719999997876585,optimal
+graph__10-1000-0.10-03_6,10-03,BB,optimal solution,verification successful | matching objectives,3069.0000000000023,3069,105.73818469047546,optimal
+graph__10-1000-0.10-03_6,10-03,BQM,integer optimal solution,verification successful | matching objectives,3069.0,3069,0.3119999999180436,optimal
+graph__10-1000-0.10-03_6,10-03,BQB,optimal solution,verification successful | matching objectives,3069.0,3069,37.73093104362488,optimal
+graph__10-1000-0.10-03_7,10-03,BM,integer optimal solution,verification successful | matching objectives,5893.0,5893,0.17100000008940697,optimal
+graph__10-1000-0.10-03_7,10-03,BB,optimal solution,verification successful | matching objectives,5893.000000000005,5893,10.282694101333618,optimal
+graph__10-1000-0.10-03_7,10-03,BQM,integer optimal solution,verification successful | matching objectives,5893.000000000001,5893,0.20299999974668026,optimal
+graph__10-1000-0.10-03_7,10-03,BQB,optimal solution,verification successful | matching objectives,5893.000000000001,5893,4.79623818397522,optimal
+graph__10-1000-0.10-03_8,10-03,BM,integer optimal solution,verification successful | matching objectives,4335.0,4335,0.4380000000819564,optimal
+graph__10-1000-0.10-03_8,10-03,BB,optimal solution,verification successful | matching objectives,4334.999999999997,4335,77.75250601768494,optimal
+graph__10-1000-0.10-03_8,10-03,BQM,"integer optimal, tolerance",verification successful | matching objectives,4339.999999999998,4340,0.17200000025331974,deviation
+graph__10-1000-0.10-03_8,10-03,BQB,optimal solution,verification successful | matching objectives,4340.0,4340,32.83057522773743,deviation
+graph__10-1000-0.10-03_9,10-03,BM,integer optimal solution,verification successful | matching objectives,3488.0,3488,0.45299999974668026,optimal
+graph__10-1000-0.10-03_9,10-03,BB,optimal solution,verification successful | matching objectives,3488.0000000000023,3488,40.80119442939758,optimal
+graph__10-1000-0.10-03_9,10-03,BQM,"integer optimal, tolerance",verification successful | matching objectives,3487.9836060209377,3488,0.2809999999590218,optimal
+graph__10-1000-0.10-03_9,10-03,BQB,optimal solution,verification successful | matching objectives,3488.0000000000005,3488,92.69943308830261,optimal
+graph__10-1000-0.10-04_0,10-04,BM,integer optimal solution,verification successful | matching objectives,5042.0,5042,0.23399999970570207,optimal
+graph__10-1000-0.10-04_0,10-04,BB,optimal solution,verification successful | matching objectives,5042.000000000003,5042,5.044691562652588,optimal
+graph__10-1000-0.10-04_0,10-04,BQM,integer optimal solution,verification successful | matching objectives,5042.000000000001,5042,0.32800000021234155,optimal
+graph__10-1000-0.10-04_0,10-04,BQB,optimal solution,verification successful | matching objectives,5042.000000000001,5042,31.219346046447754,optimal
+graph__10-1000-0.10-04_1,10-04,BM,integer optimal solution,verification successful | matching objectives,2289.0,2289,2.3280000002123415,optimal
+graph__10-1000-0.10-04_1,10-04,BB,optimal solution,verification successful | matching objectives,2289.0000000000005,2289,464.89706921577454,optimal
+graph__10-1000-0.10-04_1,10-04,BQM,integer optimal solution,verification successful | matching objectives,2289.0,2289,0.8590000001713634,optimal
+graph__10-1000-0.10-04_1,10-04,BQB,time limit exceeded,Channel constraint violation between a9 (32781-33421) and a5 (31080-31658) | matching objectives,2340.4999999999995,2340,3600.0013139247894,violation
+graph__10-1000-0.10-04_10,10-04,BM,integer optimal solution,verification successful | matching objectives,4702.0,4702,0.23400000017136335,optimal
+graph__10-1000-0.10-04_10,10-04,BB,optimal solution,verification successful | matching objectives,4702.000000000004,4702,3.8868467807769775,optimal
+graph__10-1000-0.10-04_10,10-04,BQM,integer optimal solution,verification successful | matching objectives,4702.0,4702,0.1880000000819564,optimal
+graph__10-1000-0.10-04_10,10-04,BQB,optimal solution,verification successful | matching objectives,4701.999999999999,4702,1.3485803604125977,optimal
+graph__10-1000-0.10-04_11,10-04,BM,integer optimal solution,verification successful | matching objectives,2917.0,2917,1.2820000001229346,optimal
+graph__10-1000-0.10-04_11,10-04,BB,optimal solution,verification successful | matching objectives,2916.9999999999986,2917,31.90986394882202,optimal
+graph__10-1000-0.10-04_11,10-04,BQM,integer optimal solution,verification successful | matching objectives,2917.0,2917,0.21799999987706542,optimal
+graph__10-1000-0.10-04_11,10-04,BQB,optimal solution,verification successful | matching objectives,2917.0000000000005,2917,803.0901713371277,optimal
+graph__10-1000-0.10-04_12,10-04,BM,integer optimal solution,verification successful | matching objectives,2857.0,2857,0.5309999999590218,optimal
+graph__10-1000-0.10-04_12,10-04,BB,optimal solution,verification successful | matching objectives,2857.0000000000023,2857,45.673481941223145,optimal
+graph__10-1000-0.10-04_12,10-04,BQM,integer optimal solution,verification successful | matching objectives,2857.0,2857,0.14100000029429793,optimal
+graph__10-1000-0.10-04_12,10-04,BQB,optimal solution,verification successful | matching objectives,2857.0,2857,43.741674184799194,optimal
+graph__10-1000-0.10-04_13,10-04,BM,integer optimal solution,verification successful | matching objectives,3211.0,3211,0.39100000029429793,optimal
+graph__10-1000-0.10-04_13,10-04,BB,optimal solution,verification successful | matching objectives,3211.0000000000014,3211,12.101075172424316,optimal
+graph__10-1000-0.10-04_13,10-04,BQM,"integer optimal, tolerance",verification successful | matching objectives,3220.000000000008,3220,0.14099999982863665,deviation
+graph__10-1000-0.10-04_13,10-04,BQB,optimal solution,verification successful | matching objectives,3211.0000000000005,3211,31.136155128479004,optimal
+graph__10-1000-0.10-04_14,10-04,BM,integer optimal solution,verification successful | matching objectives,2753.0,2753,0.45300000021234155,optimal
+graph__10-1000-0.10-04_14,10-04,BB,optimal solution,verification successful | matching objectives,2753.0000000000023,2753,41.150230169296265,optimal
+graph__10-1000-0.10-04_14,10-04,BQM,integer optimal solution,verification successful | matching objectives,2753.0,2753,0.25,optimal
+graph__10-1000-0.10-04_14,10-04,BQB,optimal solution,verification successful | matching objectives,2753.0,2753,106.58373260498047,optimal
+graph__10-1000-0.10-04_15,10-04,BM,integer optimal solution,verification successful | matching objectives,4420.0,4420,0.23400000017136335,optimal
+graph__10-1000-0.10-04_15,10-04,BB,optimal solution,verification successful | matching objectives,4420.000000000003,4420,3.2354283332824707,optimal
+graph__10-1000-0.10-04_15,10-04,BQM,integer optimal solution,verification successful | matching objectives,4420.000000000001,4420,0.17200000025331974,optimal
+graph__10-1000-0.10-04_15,10-04,BQB,optimal solution,verification successful | matching objectives,4420.0,4420,5.441776752471924,optimal
+graph__10-1000-0.10-04_16,10-04,BM,integer optimal solution,verification successful | matching objectives,3686.0,3686,0.23399999970570207,optimal
+graph__10-1000-0.10-04_16,10-04,BB,optimal solution,verification successful | matching objectives,3686.000000000002,3686,8.552729606628418,optimal
+graph__10-1000-0.10-04_16,10-04,BQM,integer optimal solution,verification successful | matching objectives,3686.0,3686,0.17200000025331974,optimal
+graph__10-1000-0.10-04_16,10-04,BQB,optimal solution,verification successful | matching objectives,3686.000000000001,3686,4.410025119781494,optimal
+graph__10-1000-0.10-04_17,10-04,BM,integer optimal solution,verification successful | matching objectives,3880.0,3880,0.3440000000409782,optimal
+graph__10-1000-0.10-04_17,10-04,BB,optimal solution,verification successful | matching objectives,3880.0000000000023,3880,9.87463116645813,optimal
+graph__10-1000-0.10-04_17,10-04,BQM,integer optimal solution,verification successful | matching objectives,3879.9999999999973,3880,0.1880000000819564,optimal
+graph__10-1000-0.10-04_17,10-04,BQB,optimal solution,verification successful | matching objectives,3880.0,3880,1.3553378582000732,optimal
+graph__10-1000-0.10-04_18,10-04,BM,integer optimal solution,verification successful | matching objectives,2769.0,2769,0.2809999999590218,optimal
+graph__10-1000-0.10-04_18,10-04,BB,optimal solution,verification successful | matching objectives,2769.000000000001,2769,158.18504452705383,optimal
+graph__10-1000-0.10-04_18,10-04,BQM,integer optimal solution,verification successful | matching objectives,2768.9999999999973,2769,0.7029999997466803,optimal
+graph__10-1000-0.10-04_18,10-04,BQB,optimal solution,verification successful | matching objectives,2769.0,2769,63.89367866516113,optimal
+graph__10-1000-0.10-04_19,10-04,BM,integer optimal solution,verification successful | matching objectives,2577.0,2577,0.7809999999590218,optimal
+graph__10-1000-0.10-04_19,10-04,BB,optimal solution,verification successful | matching objectives,2577.000000000002,2577,362.222060918808,optimal
+graph__10-1000-0.10-04_19,10-04,BQM,"integer optimal, tolerance",verification successful | matching objectives,2577.0,2577,0.5,optimal
+graph__10-1000-0.10-04_19,10-04,BQB,optimal solution,verification successful | matching objectives,2577.0,2577,214.2473602294922,optimal
+graph__10-1000-0.10-04_2,10-04,BM,integer optimal solution,verification successful | matching objectives,2977.0,2977,0.4059999999590218,optimal
+graph__10-1000-0.10-04_2,10-04,BB,optimal solution,verification successful | matching objectives,2977.0000000000023,2977,7.009260892868042,optimal
+graph__10-1000-0.10-04_2,10-04,BQM,integer optimal solution,verification successful | matching objectives,2976.9999999999995,2977,0.10900000017136335,optimal
+graph__10-1000-0.10-04_2,10-04,BQB,optimal solution,verification successful | matching objectives,2977.0,2977,6.200253009796143,optimal
+graph__10-1000-0.10-04_3,10-04,BM,integer optimal solution,verification successful | matching objectives,5134.0,5134,0.2190000000409782,optimal
+graph__10-1000-0.10-04_3,10-04,BB,optimal solution,verification successful | matching objectives,5134.000000000003,5134,18.26804828643799,optimal
+graph__10-1000-0.10-04_3,10-04,BQM,"integer optimal, tolerance",verification successful | matching objectives,5141.9999999999945,5142,0.26599999982863665,deviation
+graph__10-1000-0.10-04_3,10-04,BQB,optimal solution,verification successful | matching objectives,5155.999999999999,5156,2.2305800914764404,deviation
+graph__10-1000-0.10-04_4,10-04,BM,integer optimal solution,verification successful | matching objectives,3303.0,3303,0.2809999999590218,optimal
+graph__10-1000-0.10-04_4,10-04,BB,optimal solution,verification successful | matching objectives,3303.0000000000014,3303,14.881882667541504,optimal
+graph__10-1000-0.10-04_4,10-04,BQM,integer optimal solution,verification successful | matching objectives,3302.9999999999995,3303,0.17200000025331974,optimal
+graph__10-1000-0.10-04_4,10-04,BQB,optimal solution,verification successful | matching objectives,3303.0,3303,9.37838888168335,optimal
+graph__10-1000-0.10-04_5,10-04,BM,integer optimal solution,verification successful | matching objectives,3650.0,3650,1.266000000294298,optimal
+graph__10-1000-0.10-04_5,10-04,BB,optimal solution,verification successful | matching objectives,3650.0000000000027,3650,25.06421160697937,optimal
+graph__10-1000-0.10-04_5,10-04,BQM,integer optimal solution,verification successful | matching objectives,3649.9999999999995,3650,0.4690000000409782,optimal
+graph__10-1000-0.10-04_5,10-04,BQB,optimal solution,verification successful | matching objectives,3650.0000000000005,3650,14.95270299911499,optimal
+graph__10-1000-0.10-04_6,10-04,BM,integer optimal solution,verification successful | matching objectives,3909.0,3909,0.29600000008940697,optimal
+graph__10-1000-0.10-04_6,10-04,BB,optimal solution,verification successful | matching objectives,3909.0000000000023,3909,7.367250680923462,optimal
+graph__10-1000-0.10-04_6,10-04,BQM,integer optimal solution,verification successful | matching objectives,3909.0,3909,0.10899999970570207,optimal
+graph__10-1000-0.10-04_6,10-04,BQB,optimal solution,verification successful | matching objectives,3909.0000000000005,3909,1.6310992240905762,optimal
+graph__10-1000-0.10-04_7,10-04,BM,integer optimal solution,verification successful | matching objectives,4595.0,4595,0.26599999982863665,optimal
+graph__10-1000-0.10-04_7,10-04,BB,optimal solution,verification successful | matching objectives,4595.000000000001,4595,17.562973499298096,optimal
+graph__10-1000-0.10-04_7,10-04,BQM,integer optimal solution,verification successful | matching objectives,4594.999999999989,4595,0.1559999999590218,optimal
+graph__10-1000-0.10-04_7,10-04,BQB,optimal solution,verification successful | matching objectives,4595.000000000001,4595,20.855862855911255,optimal
+graph__10-1000-0.10-04_8,10-04,BM,integer optimal solution,verification successful | matching objectives,5911.0,5911,0.1559999999590218,optimal
+graph__10-1000-0.10-04_8,10-04,BB,optimal solution,verification successful | matching objectives,5911.000000000003,5911,6.867697238922119,optimal
+graph__10-1000-0.10-04_8,10-04,BQM,integer optimal solution,verification successful | matching objectives,5911.000000000001,5911,0.015999999828636646,optimal
+graph__10-1000-0.10-04_8,10-04,BQB,optimal solution,verification successful | matching objectives,5911.000000000001,5911,4.145816326141357,optimal
+graph__10-1000-0.10-04_9,10-04,BM,integer optimal solution,verification successful | matching objectives,4951.0,4951,0.25,optimal
+graph__10-1000-0.10-04_9,10-04,BB,optimal solution,verification successful | matching objectives,4951.000000000004,4951,18.96287965774536,optimal
+graph__10-1000-0.10-04_9,10-04,BQM,integer optimal solution,verification successful | matching objectives,4951.0,4951,0.1880000000819564,optimal
+graph__10-1000-0.10-04_9,10-04,BQB,optimal solution,verification successful | matching objectives,4951.0,4951,6.356445789337158,optimal
+graph__15-1000-0.10-02_0,15-02,BM,integer optimal solution,verification successful | matching objectives,8766.0,8766,0.375,optimal
+graph__15-1000-0.10-02_0,15-02,BB,optimal solution,verification successful | matching objectives,8766.0,8766,1.590090274810791,optimal
+graph__15-1000-0.10-02_0,15-02,BQM,"integer optimal, tolerance",verification successful | matching objectives,8808.99999999999,8809,0.1869999999180436,deviation
+graph__15-1000-0.10-02_0,15-02,BQB,optimal solution,verification successful | matching objectives,8814.0,8814,1.6248602867126465,deviation
+graph__15-1000-0.10-02_1,15-02,BM,integer optimal solution,verification successful | matching objectives,6852.0,6852,1.9690000000409782,optimal
+graph__15-1000-0.10-02_1,15-02,BB,optimal solution,verification successful | matching objectives,6852.0,6852,2385.188265323639,optimal
+graph__15-1000-0.10-02_1,15-02,BQM,"integer optimal, tolerance",verification successful | matching objectives,6852.000000000001,6852,0.5159999998286366,optimal
+graph__15-1000-0.10-02_1,15-02,BQB,time limit exceeded,verification successful | matching objectives,7478.000000000001,7478,3600.195373773575,timeout
+graph__15-1000-0.10-02_10,15-02,BM,integer optimal solution,verification successful | matching objectives,9579.0,9579,0.5469999997876585,optimal
+graph__15-1000-0.10-02_10,15-02,BB,optimal solution,verification successful | matching objectives,9578.999999999998,9579,98.31593465805054,optimal
+graph__15-1000-0.10-02_10,15-02,BQM,integer optimal solution,verification successful | matching objectives,9578.999999999996,9579,0.29699999978765845,optimal
+graph__15-1000-0.10-02_10,15-02,BQB,optimal solution,verification successful | matching objectives,9578.999999999998,9579,32.67880845069885,optimal
+graph__15-1000-0.10-02_11,15-02,BM,integer optimal solution,verification successful | matching objectives,9667.0,9667,0.875,optimal
+graph__15-1000-0.10-02_11,15-02,BB,optimal solution,verification successful | matching objectives,9666.999999999998,9667,573.3574135303497,optimal
+graph__15-1000-0.10-02_11,15-02,BQM,"integer optimal, tolerance",verification successful | matching objectives,9669.999999999995,9670,6.813000000081956,deviation
+graph__15-1000-0.10-02_11,15-02,BQB,optimal solution,verification successful | matching objectives,9667.0,9667,638.8701224327087,optimal
+graph__15-1000-0.10-02_12,15-02,BM,time limit exceeded,verification successful | matching objectives,5922.0,5922,3601.344000000041,timeout
+graph__15-1000-0.10-02_12,15-02,BB,time limit exceeded,verification successful | matching objectives,5922.0,5922,3600.1095640659332,timeout
+graph__15-1000-0.10-02_12,15-02,BQM,time limit exceeded,verification successful | matching objectives,5921.999999999988,5922,3604.5,timeout
+graph__15-1000-0.10-02_12,15-02,BQB,time limit exceeded,verification successful | matching objectives,7101.999999999999,7102,3600.1177349090576,timeout
+graph__15-1000-0.10-02_13,15-02,BM,integer optimal solution,verification successful | matching objectives,6389.999999999999,6390,40.125,optimal
+graph__15-1000-0.10-02_13,15-02,BB,time limit exceeded,verification successful | matching objectives,6389.999999999999,6390,3600.210350751877,timeout
+graph__15-1000-0.10-02_13,15-02,BQM,"integer optimal, tolerance",verification successful | matching objectives,6389.999999999922,6390,5.967999999877065,optimal
+graph__15-1000-0.10-02_13,15-02,BQB,time limit exceeded,verification successful | matching objectives,7374.999999999998,7375,3600.0325565338135,timeout
+graph__15-1000-0.10-02_14,15-02,BM,integer optimal solution,verification successful | matching objectives,9183.999999999998,9184,5.186999999918044,optimal
+graph__15-1000-0.10-02_14,15-02,BB,optimal solution,verification successful | matching objectives,9183.999999999998,9184,2824.8420219421387,optimal
+graph__15-1000-0.10-02_14,15-02,BQM,"integer optimal, tolerance",verification successful | matching objectives,9184.0,9184,7.516000000294298,optimal
+graph__15-1000-0.10-02_14,15-02,BQB,time limit exceeded,verification successful | matching objectives,9302.0,9302,3600.0411171913147,timeout
+graph__15-1000-0.10-02_15,15-02,BM,integer optimal solution,verification successful | matching objectives,9208.0,9208,0.7969999997876585,optimal
+graph__15-1000-0.10-02_15,15-02,BB,optimal solution,verification successful | matching objectives,9208.0,9208,318.10964918136597,optimal
+graph__15-1000-0.10-02_15,15-02,BQM,"integer optimal, tolerance",verification successful | matching objectives,9281.0,9281,0.4679999998770654,deviation
+graph__15-1000-0.10-02_15,15-02,BQB,optimal solution,verification successful | matching objectives,9281.000000000002,9281,1.3179192543029785,deviation
+graph__15-1000-0.10-02_16,15-02,BM,time limit exceeded,verification successful | matching objectives,6205.0,6205,3600.530999999959,timeout
+graph__15-1000-0.10-02_16,15-02,BB,time limit exceeded,verification successful | matching objectives,6290.0,6290,3600.4415106773376,timeout
+graph__15-1000-0.10-02_16,15-02,BQM,time limit exceeded,No-overlap constraint violation between a6 (5314-5628) and a5 (5623-6200) | matching objectives,6200.000000000005,6200,3604.3279999997467,violation
+graph__15-1000-0.10-02_16,15-02,BQB,time limit exceeded,verification successful | matching objectives,8199.000000000015,8199,3602.8570618629456,timeout
+graph__15-1000-0.10-02_17,15-02,BM,integer optimal solution,verification successful | matching objectives,7536.0,7536,4.844000000040978,optimal
+graph__15-1000-0.10-02_17,15-02,BB,optimal solution,verification successful | matching objectives,7535.999999999998,7536,1610.261955022812,optimal
+graph__15-1000-0.10-02_17,15-02,BQM,"integer optimal, tolerance",verification successful | matching objectives,7536.000000000002,7536,1.8119999999180436,optimal
+graph__15-1000-0.10-02_17,15-02,BQB,optimal solution,verification successful | matching objectives,7536.0,7536,1941.9431550502777,optimal
+graph__15-1000-0.10-02_18,15-02,BM,"integer optimal, tolerance",verification successful | matching objectives,6207.999999999976,6208,2090.9210000000894,optimal
+graph__15-1000-0.10-02_18,15-02,BB,time limit exceeded,verification successful | matching objectives,6208.0,6208,3600.465540409088,timeout
+graph__15-1000-0.10-02_18,15-02,BQM,"integer optimal, tolerance",No-overlap constraint violation between a1 (5332-6208) and a14 (0-817) | matching objectives,6202.000000000007,6202,858.8589999997057,violation
+graph__15-1000-0.10-02_18,15-02,BQB,time limit exceeded,verification successful | matching objectives,7706.999999999999,7707,3600.0495884418488,timeout
+graph__15-1000-0.10-02_19,15-02,BM,time limit exceeded,verification successful | matching objectives,6301.999999999998,6302,3600.780999999959,timeout
+graph__15-1000-0.10-02_19,15-02,BB,time limit exceeded,verification successful | matching objectives,7471.0,7471,3600.794368982315,timeout
+graph__15-1000-0.10-02_19,15-02,BQM,time limit exceeded,No-overlap constraint violation between a9 (6654-7903) and a0 (1601-2304) | matching objectives,6298.95775010906,6299,3602.907000000123,violation
+graph__15-1000-0.10-02_19,15-02,BQB,time limit exceeded,verification successful | matching objectives,6301.999999999999,6302,3600.0421442985535,timeout
+graph__15-1000-0.10-02_2,15-02,BM,"integer optimal, tolerance",verification successful | matching objectives,6812.999999999998,6813,64.625,optimal
+graph__15-1000-0.10-02_2,15-02,BB,time limit exceeded,verification successful | matching objectives,6819.0,6819,3600.2325913906097,timeout
+graph__15-1000-0.10-02_2,15-02,BQM,"integer optimal, tolerance",verification successful | matching objectives,6813.0,6813,13.157000000122935,optimal
+graph__15-1000-0.10-02_2,15-02,BQB,time limit exceeded,verification successful | matching objectives,6871.000000000001,6871,3600.052378177643,timeout
+graph__15-1000-0.10-02_3,15-02,BM,integer optimal solution,verification successful | matching objectives,7961.0,7961,3.2030000002123415,optimal
+graph__15-1000-0.10-02_3,15-02,BB,optimal solution,verification successful | matching objectives,7961.0,7961,268.92378759384155,optimal
+graph__15-1000-0.10-02_3,15-02,BQM,"integer optimal, tolerance",verification successful | matching objectives,7960.992484207119,7961,11.264999999664724,optimal
+graph__15-1000-0.10-02_3,15-02,BQB,time limit exceeded,verification successful | matching objectives,7961.0,7961,3600.670642852783,timeout
+graph__15-1000-0.10-02_4,15-02,BM,integer optimal solution,verification successful | matching objectives,6962.0,6962,1.4529999997466803,optimal
+graph__15-1000-0.10-02_4,15-02,BB,optimal solution,verification successful | matching objectives,6962.0,6962,433.8334677219391,optimal
+graph__15-1000-0.10-02_4,15-02,BQM,"integer optimal, tolerance",verification successful | matching objectives,6962.000000000001,6962,0.671000000089407,optimal
+graph__15-1000-0.10-02_4,15-02,BQB,optimal solution,verification successful | matching objectives,6962.0,6962,1837.5428953170776,optimal
+graph__15-1000-0.10-02_5,15-02,BM,integer optimal solution,verification successful | matching objectives,7475.0,7475,5.092999999877065,optimal
+graph__15-1000-0.10-02_5,15-02,BB,optimal solution,verification successful | matching objectives,7474.999999999998,7475,422.8092632293701,optimal
+graph__15-1000-0.10-02_5,15-02,BQM,"integer optimal, tolerance",verification successful | matching objectives,7514.984546544767,7515,2.5469999997876585,deviation
+graph__15-1000-0.10-02_5,15-02,BQB,time limit exceeded,verification successful | matching objectives,8385.0,8385,3600.041586637497,timeout
+graph__15-1000-0.10-02_6,15-02,BM,integer optimal solution,verification successful | matching objectives,8222.0,8222,2.984999999869615,optimal
+graph__15-1000-0.10-02_6,15-02,BB,optimal solution,verification successful | matching objectives,8221.999999999998,8222,703.5503098964691,optimal
+graph__15-1000-0.10-02_6,15-02,BQM,"integer optimal, tolerance",verification successful | matching objectives,8222.000000000002,8222,0.7339999997057021,optimal
+graph__15-1000-0.10-02_6,15-02,BQB,optimal solution,verification successful | matching objectives,8222.0,8222,1825.7342655658722,optimal
+graph__15-1000-0.10-02_7,15-02,BM,integer optimal solution,verification successful | matching objectives,7051.0,7051,0.9840000001713634,optimal
+graph__15-1000-0.10-02_7,15-02,BB,optimal solution,verification successful | matching objectives,7051.0,7051,1413.9856278896332,optimal
+graph__15-1000-0.10-02_7,15-02,BQM,integer optimal solution,verification successful | matching objectives,7050.999999999995,7051,11.359000000171363,optimal
+graph__15-1000-0.10-02_7,15-02,BQB,time limit exceeded,verification successful | matching objectives,7425.000000000002,7425,3600.0840270519257,timeout
+graph__15-1000-0.10-02_8,15-02,BM,integer optimal solution,verification successful | matching objectives,7151.0,7151,160.71900000004098,optimal
+graph__15-1000-0.10-02_8,15-02,BB,time limit exceeded,verification successful | matching objectives,7150.999999999998,7151,3600.593698978424,timeout
+graph__15-1000-0.10-02_8,15-02,BQM,"integer optimal, tolerance",verification successful | matching objectives,7150.971585360352,7151,73.81199999991804,optimal
+graph__15-1000-0.10-02_8,15-02,BQB,time limit exceeded,verification successful | matching objectives,8219.999999999998,8220,3600.0300376415253,timeout
+graph__15-1000-0.10-02_9,15-02,BM,"integer optimal, tolerance",verification successful | matching objectives,5841.0,5841,13.5,optimal
+graph__15-1000-0.10-02_9,15-02,BB,time limit exceeded,verification successful | matching objectives,5841.0,5841,3600.1145889759064,timeout
+graph__15-1000-0.10-02_9,15-02,BQM,"integer optimal, tolerance",verification successful | matching objectives,5841.0,5841,6.405999999959022,optimal
+graph__15-1000-0.10-02_9,15-02,BQB,time limit exceeded,verification successful | matching objectives,6006.999999999999,6007,3600.0644500255585,timeout
+graph__15-1000-0.10-03_0,15-03,BM,integer optimal solution,verification successful | matching objectives,7002.0,7002,0.9369999999180436,optimal
+graph__15-1000-0.10-03_0,15-03,BB,optimal solution,verification successful | matching objectives,7001.999999999998,7002,492.16269516944885,optimal
+graph__15-1000-0.10-03_0,15-03,BQM,integer optimal solution,verification successful | matching objectives,7002.0,7002,0.5940000000409782,optimal
+graph__15-1000-0.10-03_0,15-03,BQB,time limit exceeded,verification successful | matching objectives,7369.0,7369,3600.0596256256104,timeout
+graph__15-1000-0.10-03_1,15-03,BM,integer optimal solution,verification successful | matching objectives,7615.0,7615,0.6869999999180436,optimal
+graph__15-1000-0.10-03_1,15-03,BB,optimal solution,verification successful | matching objectives,7614.999999999999,7615,171.17975187301636,optimal
+graph__15-1000-0.10-03_1,15-03,BQM,"integer optimal, tolerance",verification successful | matching objectives,7629.000000000001,7629,0.5780000002123415,deviation
+graph__15-1000-0.10-03_1,15-03,BQB,optimal solution,verification successful | matching objectives,7664.999999999998,7665,4.575912952423096,deviation
+graph__15-1000-0.10-03_10,15-03,BM,integer optimal solution,verification successful | matching objectives,3989.999999999998,3990,8.140999999828637,optimal
+graph__15-1000-0.10-03_10,15-03,BB,optimal solution,verification successful | matching objectives,3989.999999999998,3990,925.2115981578827,optimal
+graph__15-1000-0.10-03_10,15-03,BQM,integer optimal solution,verification successful | matching objectives,3989.999999999956,3990,1.2970000002533197,optimal
+graph__15-1000-0.10-03_10,15-03,BQB,time limit exceeded,verification successful | matching objectives,4950.0,4950,3601.2531640529633,timeout
+graph__15-1000-0.10-03_11,15-03,BM,integer optimal solution,verification successful | matching objectives,5523.0,5523,5.4219999997876585,optimal
+graph__15-1000-0.10-03_11,15-03,BB,optimal solution,verification successful | matching objectives,5522.999999999999,5523,2321.8195180892944,optimal
+graph__15-1000-0.10-03_11,15-03,BQM,integer optimal solution,verification successful | matching objectives,5522.999999999999,5523,0.5940000000409782,optimal
+graph__15-1000-0.10-03_11,15-03,BQB,time limit exceeded,verification successful | matching objectives,6053.0,6053,3600.0627343654633,timeout
+graph__15-1000-0.10-03_12,15-03,BM,integer optimal solution,verification successful | matching objectives,4412.0,4412,13.686999999918044,optimal
+graph__15-1000-0.10-03_12,15-03,BB,optimal solution,verification successful | matching objectives,4412.0,4412,2841.6052782535553,optimal
+graph__15-1000-0.10-03_12,15-03,BQM,"integer optimal, tolerance",verification successful | matching objectives,4412.000000000017,4412,23.967999999877065,optimal
+graph__15-1000-0.10-03_12,15-03,BQB,time limit exceeded,verification successful | matching objectives,4979.999999999999,4980,3600.0684802532196,timeout
+graph__15-1000-0.10-03_13,15-03,BM,integer optimal solution,verification successful | matching objectives,6396.0,6396,0.7660000002942979,optimal
+graph__15-1000-0.10-03_13,15-03,BB,optimal solution,verification successful | matching objectives,6395.999999999998,6396,225.86293482780457,optimal
+graph__15-1000-0.10-03_13,15-03,BQM,integer optimal solution,verification successful | matching objectives,6396.0,6396,0.39099999982863665,optimal
+graph__15-1000-0.10-03_13,15-03,BQB,optimal solution,verification successful | matching objectives,6432.0,6432,143.40183067321777,deviation
+graph__15-1000-0.10-03_14,15-03,BM,integer optimal solution,verification successful | matching objectives,6559.0,6559,1.4850000003352761,optimal
+graph__15-1000-0.10-03_14,15-03,BB,optimal solution,verification successful | matching objectives,6558.999999999997,6559,277.4243059158325,optimal
+graph__15-1000-0.10-03_14,15-03,BQM,"integer optimal, tolerance",verification successful | matching objectives,6558.999999999996,6559,8.453999999910593,optimal
+graph__15-1000-0.10-03_14,15-03,BQB,time limit exceeded,verification successful | matching objectives,6621.0,6621,3600.0552175045013,timeout
+graph__15-1000-0.10-03_15,15-03,BM,integer optimal solution,verification successful | matching objectives,5042.0,5042,8.203000000212342,optimal
+graph__15-1000-0.10-03_15,15-03,BB,optimal solution,verification successful | matching objectives,5041.999999999997,5042,1342.697457075119,optimal
+graph__15-1000-0.10-03_15,15-03,BQM,"integer optimal, tolerance",verification successful | matching objectives,5041.999999999998,5042,16.04699999978766,optimal
+graph__15-1000-0.10-03_15,15-03,BQB,time limit exceeded,verification successful | matching objectives,5538.000000000001,5538,3600.061266899109,timeout
+graph__15-1000-0.10-03_16,15-03,BM,integer optimal solution,verification successful | matching objectives,5836.0,5836,1.1570000001229346,optimal
+graph__15-1000-0.10-03_16,15-03,BB,optimal solution,verification successful | matching objectives,5835.999999999997,5836,476.590913772583,optimal
+graph__15-1000-0.10-03_16,15-03,BQM,integer optimal solution,verification successful | matching objectives,5836.0000000000055,5836,0.7809999999590218,optimal
+graph__15-1000-0.10-03_16,15-03,BQB,optimal solution,verification successful | matching objectives,5836.0,5836,3220.1150419712067,optimal
+graph__15-1000-0.10-03_17,15-03,BM,integer optimal solution,verification successful | matching objectives,4739.999999999997,4740,2.1409999998286366,optimal
+graph__15-1000-0.10-03_17,15-03,BB,time limit exceeded,verification successful | matching objectives,5435.5,5436,3600.2273313999176,timeout
+graph__15-1000-0.10-03_17,15-03,BQM,integer optimal solution,verification successful | matching objectives,4740.000000000026,4740,12.969000000040978,optimal
+graph__15-1000-0.10-03_17,15-03,BQB,time limit exceeded,verification successful | matching objectives,5386.999999999999,5387,3602.1147298812866,timeout
+graph__15-1000-0.10-03_18,15-03,BM,integer optimal solution,verification successful | matching objectives,4347.0,4347,10.015999999828637,optimal
+graph__15-1000-0.10-03_18,15-03,BB,time limit exceeded,verification successful | matching objectives,4456.999999999998,4457,3600.4668605327606,timeout
+graph__15-1000-0.10-03_18,15-03,BQM,"integer optimal, tolerance",verification successful | matching objectives,4347.0,4347,31.969000000040978,optimal
+graph__15-1000-0.10-03_18,15-03,BQB,time limit exceeded,verification successful | matching objectives,5224.999999999999,5225,3600.057870388031,timeout
+graph__15-1000-0.10-03_19,15-03,BM,integer optimal solution,verification successful | matching objectives,5511.0,5511,3.25,optimal
+graph__15-1000-0.10-03_19,15-03,BB,optimal solution,verification successful | matching objectives,5510.999999999997,5511,371.6964011192322,optimal
+graph__15-1000-0.10-03_19,15-03,BQM,integer optimal solution,verification successful | matching objectives,5511.0,5511,0.6570000001229346,optimal
+graph__15-1000-0.10-03_19,15-03,BQB,time limit exceeded,verification successful | matching objectives,5792.999999999999,5793,3600.0484340190887,timeout
+graph__15-1000-0.10-03_2,15-03,BM,integer optimal solution,verification successful | matching objectives,4685.0,4685,13.171000000089407,optimal
+graph__15-1000-0.10-03_2,15-03,BB,time limit exceeded,verification successful | matching objectives,4684.999999999998,4685,3600.4376525878906,timeout
+graph__15-1000-0.10-03_2,15-03,BQM,"integer optimal, tolerance",verification successful | matching objectives,4684.999999999999,4685,4.717999999877065,optimal
+graph__15-1000-0.10-03_2,15-03,BQB,time limit exceeded,verification successful | matching objectives,5244.0,5244,3600.076719522476,timeout
+graph__15-1000-0.10-03_3,15-03,BM,time limit exceeded,verification successful | matching objectives,3875.9999999999995,3876,3601.594000000041,timeout
+graph__15-1000-0.10-03_3,15-03,BB,time limit exceeded,verification successful | matching objectives,4912.999999999999,4913,3600.0157101154327,timeout
+graph__15-1000-0.10-03_3,15-03,BQM,time limit exceeded,verification successful | matching objectives,3863.9999999999754,3864,3605.9530000002123,timeout
+graph__15-1000-0.10-03_3,15-03,BQB,time limit exceeded,verification successful | matching objectives,6499.0,6499,3602.3901455402374,timeout
+graph__15-1000-0.10-03_4,15-03,BM,integer optimal solution,verification successful | matching objectives,6691.0,6691,1.2350000003352761,optimal
+graph__15-1000-0.10-03_4,15-03,BB,optimal solution,verification successful | matching objectives,6691.000000000003,6691,229.62149620056152,optimal
+graph__15-1000-0.10-03_4,15-03,BQM,integer optimal solution,verification successful | matching objectives,6690.999999999999,6691,0.7190000000409782,optimal
+graph__15-1000-0.10-03_4,15-03,BQB,time limit exceeded,verification successful | matching objectives,6953.0,6953,3600.074637413025,timeout
+graph__15-1000-0.10-03_5,15-03,BM,integer optimal solution,verification successful | matching objectives,7364.0,7364,1.7190000000409782,optimal
+graph__15-1000-0.10-03_5,15-03,BB,optimal solution,verification successful | matching objectives,7363.999999999996,7364,84.62459325790405,optimal
+graph__15-1000-0.10-03_5,15-03,BQM,integer optimal solution,verification successful | matching objectives,7363.999999999999,7364,0.7970000002533197,optimal
+graph__15-1000-0.10-03_5,15-03,BQB,optimal solution,verification successful | matching objectives,7363.999999999999,7364,84.07624769210815,optimal
+graph__15-1000-0.10-03_6,15-03,BM,integer optimal solution,verification successful | matching objectives,4347.0,4347,1.4369999999180436,optimal
+graph__15-1000-0.10-03_6,15-03,BB,optimal solution,verification successful | matching objectives,4346.999999999997,4347,427.9622745513916,optimal
+graph__15-1000-0.10-03_6,15-03,BQM,integer optimal solution,verification successful | matching objectives,4346.999999999993,4347,1.016000000294298,optimal
+graph__15-1000-0.10-03_6,15-03,BQB,time limit exceeded,verification successful | matching objectives,4800.999999999997,4801,3600.04439163208,timeout
+graph__15-1000-0.10-03_7,15-03,BM,integer optimal solution,verification successful | matching objectives,5576.0,5576,32.53099999995902,optimal
+graph__15-1000-0.10-03_7,15-03,BB,optimal solution,verification successful | matching objectives,5576.000000000001,5576,171.16374325752258,optimal
+graph__15-1000-0.10-03_7,15-03,BQM,time limit exceeded,verification successful | matching objectives,5576.000000000002,5576,3600.0460000000894,timeout
+graph__15-1000-0.10-03_7,15-03,BQB,time limit exceeded,verification successful | matching objectives,5936.999999999999,5937,3607.666177749634,timeout
+graph__15-1000-0.10-03_8,15-03,BM,time limit exceeded,verification successful | matching objectives,3602.0,3602,3600.938000000082,timeout
+graph__15-1000-0.10-03_8,15-03,BB,time limit exceeded,verification successful | matching objectives,4085.0,4085,3601.122657060623,timeout
+graph__15-1000-0.10-03_8,15-03,BQM,time limit exceeded,verification successful | matching objectives,3638.0,3638,3602.9850000003353,timeout
+graph__15-1000-0.10-03_8,15-03,BQB,time limit exceeded,verification successful | matching objectives,4292.000000000008,4292,3600.022120952606,timeout
+graph__15-1000-0.10-03_9,15-03,BM,integer optimal solution,verification successful | matching objectives,5193.0,5193,3.3119999999180436,optimal
+graph__15-1000-0.10-03_9,15-03,BB,optimal solution,verification successful | matching objectives,5192.999999999999,5193,649.8484869003296,optimal
+graph__15-1000-0.10-03_9,15-03,BQM,"integer optimal, tolerance",verification successful | matching objectives,5193.0,5193,1.3599999998696148,optimal
+graph__15-1000-0.10-03_9,15-03,BQB,optimal solution,verification successful | matching objectives,5193.0,5193,3563.462635278702,optimal
+graph__15-1000-0.10-04_0,15-04,BM,integer optimal solution,verification successful | matching objectives,6240.0,6240,0.8440000000409782,optimal
+graph__15-1000-0.10-04_0,15-04,BB,optimal solution,verification successful | matching objectives,6240.000000000007,6240,38.64393353462219,optimal
+graph__15-1000-0.10-04_0,15-04,BQM,integer optimal solution,verification successful | matching objectives,6240.000000000001,6240,0.6410000002942979,optimal
+graph__15-1000-0.10-04_0,15-04,BQB,optimal solution,verification successful | matching objectives,6264.000000000001,6264,710.9453315734863,deviation
+graph__15-1000-0.10-04_1,15-04,BM,integer optimal solution,verification successful | matching objectives,4486.0,4486,2.2969999997876585,optimal
+graph__15-1000-0.10-04_1,15-04,BB,optimal solution,verification successful | matching objectives,4485.999999999995,4486,331.67713022232056,optimal
+graph__15-1000-0.10-04_1,15-04,BQM,integer optimal solution,verification successful | matching objectives,4485.999999999979,4486,1.125,optimal
+graph__15-1000-0.10-04_1,15-04,BQB,time limit exceeded,verification successful | matching objectives,4568.999999999999,4569,3600.096480846405,timeout
+graph__15-1000-0.10-04_10,15-04,BM,integer optimal solution,verification successful | matching objectives,3512.999999999999,3513,12.140000000130385,optimal
+graph__15-1000-0.10-04_10,15-04,BB,time limit exceeded,verification successful | matching objectives,3709.0000000000036,3709,3600.2508692741394,timeout
+graph__15-1000-0.10-04_10,15-04,BQM,integer optimal solution,verification successful | matching objectives,3513.0000000000005,3513,2.9369999999180436,optimal
+graph__15-1000-0.10-04_10,15-04,BQB,aux sub problem optimal with unscaled infeasibilities,Verification failed,4354.0,4354,372.9658489227295,solving_error
+graph__15-1000-0.10-04_11,15-04,BM,integer optimal solution,verification successful | matching objectives,5983.0,5983,0.9529999997466803,optimal
+graph__15-1000-0.10-04_11,15-04,BB,optimal solution,verification successful | matching objectives,5982.999999999998,5983,29.13297939300537,optimal
+graph__15-1000-0.10-04_11,15-04,BQM,integer optimal solution,verification successful | matching objectives,5983.0,5983,0.5780000002123415,optimal
+graph__15-1000-0.10-04_11,15-04,BQB,optimal solution,verification successful | matching objectives,5983.000000000001,5983,76.33932852745056,optimal
+graph__15-1000-0.10-04_12,15-04,BM,integer optimal solution,verification successful | matching objectives,6240.0,6240,0.7820000001229346,optimal
+graph__15-1000-0.10-04_12,15-04,BB,optimal solution,verification successful | matching objectives,6239.999999999994,6240,142.86134481430054,optimal
+graph__15-1000-0.10-04_12,15-04,BQM,"integer optimal, tolerance",verification successful | matching objectives,6246.000000000002,6246,0.7349999998696148,deviation
+graph__15-1000-0.10-04_12,15-04,BQB,optimal solution,verification successful | matching objectives,6240.0,6240,28.242366075515747,optimal
+graph__15-1000-0.10-04_13,15-04,BM,integer optimal solution,verification successful | matching objectives,4890.0,4890,1.1880000000819564,optimal
+graph__15-1000-0.10-04_13,15-04,BB,optimal solution,verification successful | matching objectives,4889.999999999998,4890,165.30962324142456,optimal
+graph__15-1000-0.10-04_13,15-04,BQM,integer optimal solution,verification successful | matching objectives,4889.999999999995,4890,0.703999999910593,optimal
+graph__15-1000-0.10-04_13,15-04,BQB,aux sub problem optimal with unscaled infeasibilities,Verification failed,5034.999999999999,5035,325.8226149082184,solving_error
+graph__15-1000-0.10-04_14,15-04,BM,integer optimal solution,verification successful | matching objectives,5998.0,5998,1.875,optimal
+graph__15-1000-0.10-04_14,15-04,BB,optimal solution,verification successful | matching objectives,5998.000000000006,5998,58.13224267959595,optimal
+graph__15-1000-0.10-04_14,15-04,BQM,integer optimal solution,verification successful | matching objectives,5997.999999999998,5998,0.6410000002942979,optimal
+graph__15-1000-0.10-04_14,15-04,BQB,optimal solution,verification successful | matching objectives,5998.0,5998,959.2059478759766,optimal
+graph__15-1000-0.10-04_15,15-04,BM,integer optimal solution,verification successful | matching objectives,2999.0,2999,458.6410000002943,optimal
+graph__15-1000-0.10-04_15,15-04,BB,time limit exceeded,verification successful | matching objectives,3534.0000000000036,3534,3601.427710533142,timeout
+graph__15-1000-0.10-04_15,15-04,BQM,time limit exceeded,verification successful | matching objectives,2998.9999999999973,2999,3600.0470000002533,timeout
+graph__15-1000-0.10-04_15,15-04,BQB,time limit exceeded,verification successful | matching objectives,3434.9999999999995,3435,3600.083817243576,timeout
+graph__15-1000-0.10-04_16,15-04,BM,integer optimal solution,verification successful | matching objectives,4832.0,4832,1.75,optimal
+graph__15-1000-0.10-04_16,15-04,BB,optimal solution,verification successful | matching objectives,4832.0000000000055,4832,943.4961068630219,optimal
+graph__15-1000-0.10-04_16,15-04,BQM,integer optimal solution,verification successful | matching objectives,4831.999999999993,4832,1.4529999997466803,optimal
+graph__15-1000-0.10-04_16,15-04,BQB,optimal solution,verification successful | matching objectives,4831.999999999999,4832,2728.458585500717,optimal
+graph__15-1000-0.10-04_17,15-04,BM,integer optimal solution,verification successful | matching objectives,6303.0,6303,0.7339999997057021,optimal
+graph__15-1000-0.10-04_17,15-04,BB,optimal solution,verification successful | matching objectives,6302.999999999993,6303,149.85593795776367,optimal
+graph__15-1000-0.10-04_17,15-04,BQM,"integer optimal, tolerance",verification successful | matching objectives,6335.999999999998,6336,0.7809999999590218,deviation
+graph__15-1000-0.10-04_17,15-04,BQB,optimal solution,verification successful | matching objectives,6335.999999999999,6336,44.80787134170532,deviation
+graph__15-1000-0.10-04_18,15-04,BM,integer optimal solution,verification successful | matching objectives,3533.0,3533,2.594000000040978,optimal
+graph__15-1000-0.10-04_18,15-04,BB,time limit exceeded,verification successful | matching objectives,3655.999999999998,3656,3600.25230717659,timeout
+graph__15-1000-0.10-04_18,15-04,BQM,integer optimal solution,verification successful | matching objectives,3533.0000000000005,3533,2.405999999959022,optimal
+graph__15-1000-0.10-04_18,15-04,BQB,time limit exceeded,verification successful | matching objectives,3790.9999999999995,3791,3600.080989599228,timeout
+graph__15-1000-0.10-04_19,15-04,BM,integer optimal solution,verification successful | matching objectives,3968.0,3968,1.3130000000819564,optimal
+graph__15-1000-0.10-04_19,15-04,BB,optimal solution,verification successful | matching objectives,3967.9999999999977,3968,1249.6722738742828,optimal
+graph__15-1000-0.10-04_19,15-04,BQM,integer optimal solution,verification successful | matching objectives,3968.0,3968,2.844000000040978,optimal
+graph__15-1000-0.10-04_19,15-04,BQB,time limit exceeded,verification successful | matching objectives,4057.9999999999995,4058,3600.043171644211,timeout
+graph__15-1000-0.10-04_2,15-04,BM,integer optimal solution,verification successful | matching objectives,4277.0,4277,9.734000000171363,optimal
+graph__15-1000-0.10-04_2,15-04,BB,optimal solution,verification successful | matching objectives,4277.000000000005,4277,546.5891757011414,optimal
+graph__15-1000-0.10-04_2,15-04,BQM,integer optimal solution,verification successful | matching objectives,4277.000000000001,4277,5.45299999974668,optimal
+graph__15-1000-0.10-04_2,15-04,BQB,time limit exceeded,verification successful | matching objectives,4632.0,4632,3600.080607652664,timeout
+graph__15-1000-0.10-04_3,15-04,BM,integer optimal solution,verification successful | matching objectives,4658.0,4658,2.7659999998286366,optimal
+graph__15-1000-0.10-04_3,15-04,BB,optimal solution,verification successful | matching objectives,4657.999999999997,4658,207.0083258152008,optimal
+graph__15-1000-0.10-04_3,15-04,BQM,integer optimal solution,verification successful | matching objectives,4657.999999999999,4658,0.8599999998696148,optimal
+graph__15-1000-0.10-04_3,15-04,BQB,optimal solution,verification successful | matching objectives,4658.0,4658,1213.9016752243042,optimal
+graph__15-1000-0.10-04_4,15-04,BM,integer optimal solution,verification successful | matching objectives,3219.0,3219,139.95300000021234,optimal
+graph__15-1000-0.10-04_4,15-04,BB,time limit exceeded,verification successful | matching objectives,3522.999999999999,3523,3600.2358436584473,timeout
+graph__15-1000-0.10-04_4,15-04,BQM,time limit exceeded,No-overlap constraint violation between a9 (3764-4704) and a8 (7940-8582) | matching objectives,3236.5000000000014,3237,3600.0470000002533,violation
+graph__15-1000-0.10-04_4,15-04,BQB,time limit exceeded,verification successful | matching objectives,4157.0,4157,3600.0649333000183,timeout
+graph__15-1000-0.10-04_5,15-04,BM,integer optimal solution,verification successful | matching objectives,3433.0,3433,217.98400000017136,optimal
+graph__15-1000-0.10-04_5,15-04,BB,time limit exceeded,verification successful | matching objectives,3721.0,3721,3601.3418278694153,timeout
+graph__15-1000-0.10-04_5,15-04,BQM,"integer optimal, tolerance",verification successful | matching objectives,3433.0000000000005,3433,1914.3589999997057,optimal
+graph__15-1000-0.10-04_5,15-04,BQB,time limit exceeded,verification successful | matching objectives,3921.9999999999995,3922,3600.068255186081,timeout
+graph__15-1000-0.10-04_6,15-04,BM,integer optimal solution,verification successful | matching objectives,6241.0,6241,1.0630000000819564,optimal
+graph__15-1000-0.10-04_6,15-04,BB,optimal solution,verification successful | matching objectives,6241.000000000006,6241,42.751956939697266,optimal
+graph__15-1000-0.10-04_6,15-04,BQM,integer optimal solution,verification successful | matching objectives,6241.000000000001,6241,2.3280000002123415,optimal
+graph__15-1000-0.10-04_6,15-04,BQB,optimal solution,verification successful | matching objectives,6240.999999999999,6241,356.94289350509644,optimal
+graph__15-1000-0.10-04_7,15-04,BM,integer optimal solution,verification successful | matching objectives,5298.0,5298,1.4220000002533197,optimal
+graph__15-1000-0.10-04_7,15-04,BB,optimal solution,verification successful | matching objectives,5297.9999999999945,5298,246.31860041618347,optimal
+graph__15-1000-0.10-04_7,15-04,BQM,integer optimal solution,verification successful | matching objectives,5298.0,5298,0.8600000003352761,optimal
+graph__15-1000-0.10-04_7,15-04,BQB,optimal solution,verification successful | matching objectives,5322.0,5322,29.209469318389893,deviation
+graph__15-1000-0.10-04_8,15-04,BM,integer optimal solution,verification successful | matching objectives,3387.0,3387,10.0,optimal
+graph__15-1000-0.10-04_8,15-04,BB,time limit exceeded,verification successful | matching objectives,3506.999999999998,3507,3600.257752418518,timeout
+graph__15-1000-0.10-04_8,15-04,BQM,integer optimal solution,verification successful | matching objectives,3387.0000000000005,3387,0.5149999996647239,optimal
+graph__15-1000-0.10-04_8,15-04,BQB,time limit exceeded,verification successful | matching objectives,3675.0,3675,3600.0330278873444,timeout
+graph__15-1000-0.10-04_9,15-04,BM,integer optimal solution,verification successful | matching objectives,5570.999999999997,5571,3.155999999959022,optimal
+graph__15-1000-0.10-04_9,15-04,BB,optimal solution,verification successful | matching objectives,5570.9999999999945,5571,595.0682418346405,optimal
+graph__15-1000-0.10-04_9,15-04,BQM,integer optimal solution,verification successful | matching objectives,5571.000000000001,5571,0.375,optimal
+graph__15-1000-0.10-04_9,15-04,BQB,time limit exceeded,verification successful | matching objectives,5625.999999999999,5626,3600.048463821411,timeout

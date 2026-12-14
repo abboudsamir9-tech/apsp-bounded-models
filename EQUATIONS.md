@@ -77,10 +77,10 @@ Subproblem tolerance 10⁻⁹ (Sec. VIII-B): line 12.
 | Item | Paper | File:line |
 |---|---|---|
 | Cut z ≥ ob(π̄, x, y) via (35) with open x, y (π^nd over all tasks, correction 3) | (21)+(35) | `bounded_magnanti_benders.py:101-144` |
-| Papadakos core point v̄′₀ = ½v̄₀; v̄′ₖ = ½v̄′ₖ₋₁ + ½v̄ₖ (correction 1) | Sec. VII-D (p. 10) | `bounded_magnanti_benders.py:44-76` (`_calculate_core_point_paper`; the authors' version is preserved verbatim as `_calculate_core_point_legacy`, line 78, for `paper_faithful=False`); Quinton analogue `bounded_quinton_magnanti_benders.py:41-73` (legacy path 75-95) |
-| Algorithm 1 loop (MP → DSP → core point → ASP → cut) | Sec. VII-D | `combinatorial_optimization_tools/magnanti_wong_papadakos_benders_decomposition.py:104-254` (`__solve`) |
-| Stop when UB − LB ≤ ε (engine uses strict <; documented note) | Alg. 1 | engine line 261 |
-| ε = 10⁻⁶ in Bounded Benders (correction 2); BQB keeps 10⁻⁹ (recorded decision) | Sec. VIII-B | `bounded_magnanti_benders.py:28-29`; engine default line 11 |
+| Papadakos core point v̄′₀ = ½v̄₀; v̄′ₖ = ½v̄′ₖ₋₁ + ½v̄ₖ (correction 1) | Sec. VII-D (p. 10) | `bounded_magnanti_benders.py:44-76` (`_calculate_core_point_paper`; the authors' version is preserved verbatim as `_calculate_core_point_legacy`, line 78, for `paper_faithful=False`); Quinton analogue `bounded_quinton_magnanti_benders.py:40-72` (legacy path 74-94) |
+| Algorithm 1 loop (MP → DSP → core point → ASP → cut) | Sec. VII-D | `combinatorial_optimization_tools/magnanti_wong_papadakos_benders_decomposition.py:133-191` (`__solve`) |
+| Stop when UB − LB ≤ ε (engine uses strict <; documented note) | Alg. 1 | engine line 186 |
+| ε = 10⁻⁶ in Bounded Benders (correction 2); BQB keeps 10⁻⁹ (recorded decision) | Sec. VIII-B | `bounded_magnanti_benders.py:28-29`; engine default line 19 |
 
 ## Quinton models (Section VIII-A, models 5–6)
 
@@ -91,4 +91,4 @@ paper describes; the in-code comments carry that numbering
 | Item | Paper | File:line |
 |---|---|---|
 | Bound −B ≤ K_{t1,t2} ≤ B (the paper's addition to Quinton's model) | Sec. VIII-A (p. 11) | `bounded_quinton_monolithic.py:21-22`, `bounded_quinton_master.py:20-21` (`lb=-self.data.BOUND, ub=self.data.BOUND`) |
-| Objective max τ, period µ = 1/τ | Sec. VIII-A | `bounded_quinton_monolithic.py:73`, `bounded_quinton_primal_sub.py:59`; `solve_instance.py` reports `1/get_objective()` |
+| Objective max τ, period µ = 1/τ | Sec. VIII-A | `bounded_quinton_monolithic.py:73`, `bounded_quinton_primal_sub.py:59`; `solve_instance.py` reports `1 / value for positive throughput` |

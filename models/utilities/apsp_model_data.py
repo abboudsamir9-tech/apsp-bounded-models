@@ -1,5 +1,6 @@
 import sdf3_python_utilities as sdf3
-from models.configuration.apsp_configure import *
+from combinatorial_optimization_tools import ModelData
+from models.configuration.apsp_configure import APSPConfigure
 
 
 class APSPModelData(ModelData):

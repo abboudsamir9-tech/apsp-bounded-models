@@ -1,4 +1,3 @@
-import pandas as pd
 import xml.etree.ElementTree as ET
 
 
@@ -36,30 +35,8 @@ def parse_application_graph_from_root(root):
 
 
 def parse_application_graph_from_xml(file_path):
-    """ Parses the SDF3 XML file, extracting actors, channels, execution times, and processor mappings. """
-
-    # Load XML file
-    tree = ET.parse(file_path)
-    root = tree.getroot()
-
-    # Ensure correct SDF3 format
-    if root.tag != "sdf3":
-        raise ValueError("Invalid SDF3 file format")
-
-    data = {
-        "graphs": [],
-        "actors": [],
-        "channels": [],
-        "execution_times": [],
-        "processors": []
-    }
-
-    # Extract Application Graph
-    application = root.find("applicationGraph")
-    if application is not None:
-        _parse_application_graph(application, data)
-
-    return data
+    """Read an SDF3 file and extract its application graph."""
+    return parse_application_graph_from_root(parse_sdf3_xml(file_path))
 
 
 def _parse_application_graph(app, data):
@@ -111,47 +88,3 @@ def _parse_application_graph(app, data):
                     # Collect unique processors
                     if processor_type not in [entry["Processor"] for entry in data["processors"]]:
                         data["processors"].append({"Processor": processor_type})
-
-
-
-if __name__ == "__main__":
-    # Example usage
-
-    file_path = "graph.xml"  # Replace with actual SDF3 file path
-    sdf_data = parse_application_graph_from_xml(file_path)
-    #
-    # Convert to DataFrames
-    df_graphs = pd.DataFrame(sdf_data["graphs"])
-    df_actors = pd.DataFrame(sdf_data["actors"])
-    df_channels = pd.DataFrame(sdf_data["channels"])
-    df_execution_times = pd.DataFrame(sdf_data["execution_times"])
-    df_processors = pd.DataFrame(sdf_data["processors"])
-
-    # Display DataFrames
-    print("\n--- Graphs Overview ---")
-    print(df_graphs)
-
-    print("\n--- Actors Overview ---")
-    print(df_actors)
-
-    print("\n--- Channels Overview ---")
-    print(df_channels)
-
-    print("\n--- Execution Times Overview ---")
-    print(df_execution_times)
-
-    print("\n--- Processors Overview ---")
-    print(df_processors)
-
-    actor_name = "motion_estimation"  # Replace with the actor you're looking for
-    processor_name = "p"  # Replace with the processor name
-
-    execution_time = df_execution_times[
-        (df_execution_times["Actor"] == actor_name) &
-        (df_execution_times["Processor"] == processor_name)
-    ]["Execution Time"].values
-
-    if len(execution_time) > 0:
-        print(f"Execution time of {actor_name} on {processor_name}: {execution_time[0]}")
-    else:
-        print("No execution time found for this actor on the specified processor.")

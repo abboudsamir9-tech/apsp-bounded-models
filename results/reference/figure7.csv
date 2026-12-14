@@ -1,0 +1,5 @@
+model,total,optimal,timeout,violation,deviation,solving_error
+BM,120,114,6,0,0,0
+BB,120,101,19,0,0,0
+BQM,120,99,6,5,10,0
+BQB,120,65,40,1,12,2
