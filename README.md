@@ -2,7 +2,7 @@
 
 [Report (PDF)](report.pdf) · [Report source](REPORT.md) · [Equation map](EQUATIONS.md) · [Archived outcome rows](results/reference/outcomes.csv)
 
-This individual first pass regenerates the bounded portions of Figures 7–9 in van Os et al., [Optimal Resource Allocation and Periodic Scheduling](https://doi.org/10.1109/RTAS68450.2026.00015), RTAS 2026, Section VIII. The fresh CPLEX pilot covers six graphs and both modes. Of 48 completed cases, 41 were verified optimal, four verified within tolerance and three timed out. The joint implementation by Rakan Al Qawasmi and Sameer Amjad Abboud builds on the Electronic Systems Group’s [APSP-toolset 1.0.2](https://github.com/TUE-EE-ES/APSP-toolset/releases/tag/1.0.2) under the [MIT license](LICENSE).
+This report regenerates the bounded portions of Figures 7–9 in van Os et al., [Optimal Resource Allocation and Periodic Scheduling](https://doi.org/10.1109/RTAS68450.2026.00015), RTAS 2026, Section VIII. The fresh CPLEX pilot covers six graphs and both modes. Of 48 completed cases, 41 were verified optimal, four verified within tolerance and three timed out. The joint implementation by Rakan Al Kawasmy and Sameer Amjad Abboud builds on the Electronic Systems Group’s [APSP-toolset 1.0.2](https://github.com/TUE-EE-ES/APSP-toolset/releases/tag/1.0.2) under the [MIT license](LICENSE).
 
 **Phase 2 benchmark evidence came from one instance.** The [saved example](evidence/final_example_log.txt) records µ = 6494 on [graph__10-1000-0.10-02_0.xml](example/graph__10-1000-0.10-02_0.xml) for all four methods. The [historical test log](evidence/final_pytest_log.txt) covers the earlier implementation. Neither establishes performance on other benchmark graphs.
 

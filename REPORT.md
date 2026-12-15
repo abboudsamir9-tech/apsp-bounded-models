@@ -1,7 +1,7 @@
 # Optimal resource allocation and periodic scheduling
 ## Phase 3 • Published results and a six-graph CPLEX pilot
 
-**Sameer Amjad Abboud (20220778) • Individual report • 15 December 2026**
+**Sameer Amjad Abboud (20220778) • Rakan Al Kawasmy (20210161) • 15 December 2026**
 
 The four bounded models in van Os et al. [1] produced 114, 101, 99 and 65 qualifying solutions out of 120 each, in the order BM, BB, BQM and BQB. I recovered these counts from the authors’ archived solver and verification records [2]. On the 15-task graphs BM qualified on 55 of 60, compared with 41 for BB. On the 10-task graphs BB qualified on all 60 and BM on 59. In a fresh partial reproduction, 45 of 48 cases passed verification. All 45 agreed with the archived BM period after rounding. Three BQB cases timed out.
 
@@ -9,7 +9,7 @@ The four bounded models in van Os et al. [1] produced 114, 101, 99 and 65 qualif
 
 Bounded Monolithic (BM) solves a single mixed-integer program for the minimum period µ. Bounded Benders (BB) decomposes the problem and adds cuts to refine the master problem. These are the two methods proposed in Sections VI and VII. The hybrids Bounded Quinton Monolithic (BQM) and Bounded Quinton Benders (BQB) apply the bound B = |T| + |R| to Quinton’s relative repetition variables. They maximize throughput τ. For positive τ, the comparable period is µ = 1/τ. The archived objectives already use periods.
 
-The joint Phase 2 project tested one benchmark graph, graph__10-1000-0.10-02_0.xml. Its stored log reports µ = 6494 for all four models, with BQM optimal within tolerance. One graph cannot establish success rates or scaling. This report builds on that implementation by Rakan Al Qawasmi and Sameer Amjad Abboud. The two unbounded methods appear only in the archived data used to reconstruct the paper’s comparison rules.
+The joint Phase 2 project tested one benchmark graph, graph__10-1000-0.10-02_0.xml. Its stored log reports µ = 6494 for all four models, with BQM optimal within tolerance. One graph cannot establish success rates or scaling. This report builds on that implementation by Rakan Al Kawasmy and Sameer Amjad Abboud. The two unbounded methods appear only in the archived data used to reconstruct the paper’s comparison rules.
 
 ### Experimental design
 
