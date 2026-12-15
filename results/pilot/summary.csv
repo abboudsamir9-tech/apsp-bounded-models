@@ -1,0 +1,3 @@
+mode,expected,attempts,attempted,missing,optimal,tolerance_qualified,timeout,other,verified,failed_verification,unchecked,rounded_matches,rounded_differences,timed,runtime_seconds,median_seconds,wall_seconds
+paper_faithful,24,25,24,0,20,2,2,0,22,0,2,20,2,24,7557.763000000086,3.1560000000172295,7610.770000000164
+legacy,24,24,24,0,21,2,1,0,23,0,1,20,3,24,5691.517000000087,1.7185000000172295,5736.89099999988

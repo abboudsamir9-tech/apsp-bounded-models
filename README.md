@@ -1,8 +1,8 @@
 # APSP bounded models • Phase 3
 
-[Report draft (PDF)](report.pdf) · [Report source](REPORT.md) · [Equation map](EQUATIONS.md) · [Archived outcome rows](results/reference/outcomes.csv)
+[Report (PDF)](report.pdf) · [Report source](REPORT.md) · [Equation map](EQUATIONS.md) · [Archived outcome rows](results/reference/outcomes.csv)
 
-This individual first pass regenerates the bounded portions of Figures 7–9 in van Os et al., [Optimal Resource Allocation and Periodic Scheduling](https://doi.org/10.1109/RTAS68450.2026.00015), RTAS 2026, Section VIII. Fresh CPLEX runs are pending. The joint implementation by Rakan Al Qawasmi and Sameer Amjad Abboud builds on the Electronic Systems Group’s [APSP-toolset 1.0.2](https://github.com/TUE-EE-ES/APSP-toolset/releases/tag/1.0.2) under the [MIT license](LICENSE).
+This individual first pass regenerates the bounded portions of Figures 7–9 in van Os et al., [Optimal Resource Allocation and Periodic Scheduling](https://doi.org/10.1109/RTAS68450.2026.00015), RTAS 2026, Section VIII. The fresh CPLEX pilot covers six graphs and both modes. Of 48 completed cases, 41 were verified optimal, four verified within tolerance and three timed out. The joint implementation by Rakan Al Qawasmi and Sameer Amjad Abboud builds on the Electronic Systems Group’s [APSP-toolset 1.0.2](https://github.com/TUE-EE-ES/APSP-toolset/releases/tag/1.0.2) under the [MIT license](LICENSE).
 
 **Phase 2 benchmark evidence came from one instance.** The [saved example](evidence/final_example_log.txt) records µ = 6494 on [graph__10-1000-0.10-02_0.xml](example/graph__10-1000-0.10-02_0.xml) for all four methods. The [historical test log](evidence/final_pytest_log.txt) covers the earlier implementation. Neither establishes performance on other benchmark graphs.
 
@@ -82,4 +82,11 @@ The upstream reference is release 1.0.2 at `9ca72948db1526b48f63e0b614164e73d7c7
 - The models set MIP emphasis 2 and numerical emphasis 1. The monolithic 10⁻⁶ simplex optimality tolerance is distinct from the relative MIP gap. Capture the effective environment, thread setting and CPLEX seed with the preflight. Automatic threads can use different CPU resources across machines.
 - Tiny synthetic cases in [the ground-truth tests](tests/test_ground_truth.py) illustrate limitations of the original big-M choice and missing feasibility cuts. The formulations retain those choices. The [equation map](EQUATIONS.md) documents the sign convention in the dual.
 
-The solver-free pass covers the archived data, runner mechanics and simulated termination paths. The licensed example, full model regressions and fresh benchmark comparisons remain pending.
+The solver-free pass covers the archived data, runner mechanics and simulated termination paths. The live example verified in both modes. Its Benders indices differ from the historical assertions in tests/test_stage3_switch.py. Full licensed regression testing remains pending.
+
+
+## Fresh pilot evidence
+
+Run `python -m experiments.pilot` from the root to rebuild the [comparison](results/pilot/comparison.csv), [mode totals](results/pilot/summary.csv) and [graph periods](results/pilot/periods.csv) from the [49 recorded attempts](evidence/pilot/results.csv). For another run, supply `--input results/benchmark/results.csv`. The latest attempt per key counts once. The [coverage file](evidence/pilot/coverage.csv) includes overlapping suites, so filter panel to pilot.
+
+[License check](evidence/pilot/license.json) and [environment snapshots](evidence/pilot/environment) record the settings. The interpreter path is project-relative. The attempt_directory field records local provenance. Large solver exports stay on the execution machine. See the [initial log](evidence/pilot/pilot.log) and [resume log](evidence/pilot/resume.log).

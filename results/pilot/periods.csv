@@ -1,0 +1,7 @@
+group,instance,BM_mu,BM_status,BB_mu,BB_status,BQM_mu,BQM_status,BQB_mu,BQB_status,BM_legacy_mu,BM_legacy_status,BB_legacy_mu,BB_legacy_status,BQM_legacy_mu,BQM_legacy_status,BQB_legacy_mu,BQB_legacy_status,verified_solutions,distinct_periods,common_verified_mu
+10-02,graph__10-1000-0.10-02_0,6494,optimal,6494,optimal,6494,tolerance_qualified,6494,optimal,6494,optimal,6494,optimal,6494,tolerance_qualified,6494,optimal,8,1,6494
+10-03,graph__10-1000-0.10-03_0,4465,optimal,4465,optimal,4465,optimal,4465,optimal,4465,optimal,4465,optimal,4465,optimal,4465,optimal,8,1,4465
+10-04,graph__10-1000-0.10-04_0,5042,optimal,5042,optimal,5042,tolerance_qualified,5042,optimal,5042,optimal,5042,optimal,5042,tolerance_qualified,5042,optimal,8,1,5042
+15-02,graph__15-1000-0.10-02_0,8766,optimal,8766,optimal,8766,optimal,8766,optimal,8766,optimal,8766,optimal,8766,optimal,8766,optimal,8,1,8766
+15-03,graph__15-1000-0.10-03_0,7002,optimal,7002,optimal,7002,optimal,7106,timeout,7002,optimal,7002,optimal,7002,optimal,7200,timeout,6,1,7002
+15-04,graph__15-1000-0.10-04_0,6240,optimal,6240,optimal,6240,optimal,6255,timeout,6240,optimal,6240,optimal,6240,optimal,6240,optimal,7,1,6240

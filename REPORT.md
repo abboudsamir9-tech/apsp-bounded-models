@@ -1,15 +1,15 @@
 # Optimal resource allocation and periodic scheduling
-## Phase 3 • Reproduction from published data
+## Phase 3 • Published results and a six-graph CPLEX pilot
 
-**Sameer Amjad Abboud (20220778) • Individual working draft • 14 December 2026**
+**Sameer Amjad Abboud (20220778) • Individual report • 15 December 2026**
 
-The four bounded models in van Os et al. [1] produced 114, 101, 99 and 65 qualifying solutions out of 120 each, in the order BM, BB, BQM and BQB. I recovered these counts from the authors’ archived solver and verification records [2]. On the 15-task graphs BM qualified on 55 of 60, compared with 41 for BB. On the 10-task graphs BB qualified on all 60 and BM on 59. The analysis below covers the published data. Fresh IBM CPLEX execution is pending.
+The four bounded models in van Os et al. [1] produced 114, 101, 99 and 65 qualifying solutions out of 120 each, in the order BM, BB, BQM and BQB. I recovered these counts from the authors’ archived solver and verification records [2]. On the 15-task graphs BM qualified on 55 of 60, compared with 41 for BB. On the 10-task graphs BB qualified on all 60 and BM on 59. In a fresh partial reproduction, 45 of 48 cases passed verification. All 45 agreed with the archived BM period after rounding. Three BQB cases timed out.
 
 ### Scope and evidence
 
 Bounded Monolithic (BM) solves a single mixed-integer program for the minimum period µ. Bounded Benders (BB) decomposes the problem and adds cuts to refine the master problem. These are the two methods proposed in Sections VI and VII. The hybrids Bounded Quinton Monolithic (BQM) and Bounded Quinton Benders (BQB) apply the bound B = |T| + |R| to Quinton’s relative repetition variables. They maximize throughput τ. For positive τ, the comparable period is µ = 1/τ. The archived objectives already use periods.
 
-The joint Phase 2 project tested one benchmark graph, graph__10-1000-0.10-02_0.xml. Its stored log reports µ = 6494 for all four models, with BQM optimal within tolerance. One graph cannot establish success rates or scaling. This draft builds on that implementation by Rakan Al Qawasmi and Sameer Amjad Abboud. The two unbounded methods appear only in the archived data used to reconstruct the paper’s comparison rules.
+The joint Phase 2 project tested one benchmark graph, graph__10-1000-0.10-02_0.xml. Its stored log reports µ = 6494 for all four models, with BQM optimal within tolerance. One graph cannot establish success rates or scaling. This report builds on that implementation by Rakan Al Qawasmi and Sameer Amjad Abboud. The two unbounded methods appear only in the archived data used to reconstruct the paper’s comparison rules.
 
 ### Experimental design
 
@@ -61,6 +61,53 @@ The median times were 0.234 seconds for BM, 0.188 for BQM, 9.214 for BB and 6.68
 
 ---
 
+## Fresh CPLEX results on six graphs
+
+The pilot used graph index 0 in each task and resource group, including the Phase 2 example. I ran four models in each of two modes per graph. The table gives verified results out of four per mode and the common rounded period for those results. The archived column counts qualifying bounded models under the Figure 7 rule.
+
+| Group | Archived | Default | Legacy | Period µ |
+|---|---|---|---|---|
+| 10-02 | 4/4 | 4/4 | 4/4 | 6494 |
+| 10-03 | 4/4 | 4/4 | 4/4 | 4465 |
+| 10-04 | 4/4 | 4/4 | 4/4 | 5042 |
+| 15-02 | 2/4 | 4/4 | 4/4 | 8766 |
+| 15-03 | 3/4 | 3/4 | 3/4 | 7002 |
+| 15-04 | 3/4 | 3/4 | 4/4 | 6240 |
+
+### Verification and period agreement
+
+The corrected default returned 20 verified optimal statuses, two verified tolerance-qualified results and two timeouts. Legacy returned 21, two and one respectively. All four tolerance-qualified results came from BQM on 10-02 and 10-04. All 45 completed solutions passed feasibility and reconstructed objective checks. The three timeout incumbents were unchecked.
+
+In each mode, 20 verified periods matched the same model’s published row after rounding. All five differences occurred on rows the authors’ rule labels as deviating. On 15-02 the archived BQM and BQB periods were 8809 and 8814. Both local modes returned 8766, matching BM and BB. On 15-04 legacy BQB returned 6240 versus 6264 in the archive.
+
+### Time limits and recovery
+
+On 15-03, BQB timed out in the archive and both local modes. Incumbent periods were 7369 in the archive, 7106 locally by default and 7200 in legacy mode. On 15-04 the first default BQB attempt was interrupted. Its retry timed out with an incumbent of 6255. The raw log includes 49 attempts for 48 cases. Only the latest attempt for each case contributes to the table.
+
+---
+
+## Execution conditions and interpretation
+
+### Local environment
+
+The pilot ran on Windows x64 (build 26200), Intel Core i5-8250U, eight logical processors and approximately 8 GB RAM. Python 3.10.11 used DOcplex 2.32.264, CPLEX Python package 22.2.0.1 and runtime 22.2.0.0. The 1,001-variable academic license probe reached an integer optimum.
+
+Each process used SDF3 naming, Python hash seed 0, automatic CPLEX threads and parallel mode, and the default solver seed (202009243 at preflight). The models set MIP emphasis 2 and numerical emphasis 1. The 3,600-second limit applied per case with a 120-second process grace period. Benders allowed one million attempts.
+
+### Runtime and iteration differences
+
+The 24 latest default cases consumed 7,558 reported solve seconds in total, versus 5,692 in legacy mode. These totals include timeouts. Monolithic times come from solver details and Benders times cover the decomposition loop. The extra default timeout strongly affects the totals. A single run per configuration on different hardware from the paper cannot establish a general speed ranking.
+
+For the example, BB and BQB ended at zero-based indices 25 and 91 in default mode and 70 and 79 in legacy mode. The historical regression expectations are 29 and 55, then 55 and 92. All eight example solutions verified at 6494. The machine-specific iteration assertions would fail on these observations. The cause of the different search paths remains unresolved.
+
+### Evidence and scope
+
+The solver code ran at commit 68dbba5. The resumed environment recorded a dirty working tree while the pilot analysis script was untracked. Tracked solver sources matched the original checkout. The comparison pairs each recorded period with the archived row for that graph and model. Positive hybrid throughput is inverted once. Rounding follows the published analysis and can hide smaller differences.
+
+Run python -m experiments.pilot to regenerate the comparison, summary and periods tables from the supplied attempt records. Figures 7–9 retain the full archived population and original timing filter. This pilot provides fresh evidence on 6 of 120 graphs.
+
+---
+
 ## Software corrections and reproducibility
 
 ### Phase 2 feedback
@@ -73,11 +120,11 @@ The unused JSON helper decoded a path string as JSON. Removing it leaves solutio
 
 From the repository root, install requirements-analysis.txt in a clean Python environment. Run python -m experiments.analyze followed by python -m experiments.plot. The output in results/reference includes the per-graph classifications, counts by group, matched timing rows and percentile statistics. The figures directory contains the three regenerated plots. All 28 solver-free tests passed on Python 3.12.14. The plan-only test validated the 120 XML checksums and enumerated 960 unrun jobs across two configurations. Simulated child processes exercised resume, retry and crash recovery. The README gives the test and licensed execution commands.
 
-### Pending experiments and limitations
+### Configuration and limitations
 
-The runner supports the example, a six-graph pilot, a 36-graph subset and all 120 graphs. Local legacy mode restores the upstream core-point calculation and BB stopping tolerance while retaining project fixes. The corrected default averages core points and uses a BB tolerance of 10⁻⁶. BQB retains 10⁻⁹ in throughput units. Neither local configuration has fresh results in this draft.
+The runner supports the example, a six-graph pilot, a 36-graph subset and all 120 graphs. Local legacy mode restores the upstream core-point calculation and BB stopping tolerance while retaining project fixes. The corrected default averages core points and uses a BB tolerance of 10⁻⁶. BQB retains 10⁻⁹ in throughput units. Only the Benders models change with the switch. BM and BQM provide repeated controls.
 
-A later comparison should record the licensed environment and match each attempted model and graph to its archived row. Report missing cases, errors, timeouts, tolerance-qualified outcomes and failed checks alongside verified solutions. The current result is a computational regeneration of the bounded portions of Figures 7–9. Independent solver performance and solution agreement remain open.
+The comparison uses one graph per group, selected by index before execution. Generalizing the pilot’s success rates to all 120 graphs would require broader sampling. The local solver and hardware differ from the publication.
 
 ### References
 

@@ -1,0 +1,12 @@
+pilot: 48 model/instance pairs (both)
+[1/5] BQB/graph__15-1000-0.10-04_0
+  timeout
+[2/5] BM_legacy/graph__15-1000-0.10-04_0
+  optimal
+[3/5] BB_legacy/graph__15-1000-0.10-04_0
+  optimal
+[4/5] BQM_legacy/graph__15-1000-0.10-04_0
+  optimal
+[5/5] BQB_legacy/graph__15-1000-0.10-04_0
+  optimal
+41 optimal, 3 timeout, 4 tolerance_qualified
